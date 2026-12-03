@@ -1,544 +1,1305 @@
 [
-  {
-    "category": "Panchayati Raj",
-    "items": [
-      {
-        "name": "Balwant Rai Mehta Committee",
-        "year": "1957",
-        "chairperson": "Balwant Rai Mehta",
-        "purpose": "Review of the Community Development Programme and National Extension Service.",
-        "recommendation": "Recommended a three-tier Panchayati Raj system."
-      },
-      {
-        "name": "Santhanam Committee — Panchayat Finance",
-        "year": "1963",
-        "chairperson": "K. Santhanam",
-        "purpose": "Examined the financial resources of Panchayati Raj institutions.",
-        "recommendation": "Recommendations focused on strengthening Panchayat finances."
-      },
-      {
-        "name": "Ashok Mehta Committee",
-        "year": "1977",
-        "chairperson": "Ashok Mehta",
-        "purpose": "Review of Panchayati Raj.",
-        "recommendation": "Recommended a two-tier system: Mandal Panchayat and Zila Parishad."
-      },
-      {
-        "name": "G.V.K. Rao Committee",
-        "year": "1985",
-        "chairperson": "G.V.K. Rao",
-        "purpose": "Review of rural development and administration.",
-        "recommendation": "Recommended a central role for Zila Parishads in rural development."
-      },
-      {
-        "name": "L.M. Singhvi Committee",
-        "year": "1986",
-        "chairperson": "L.M. Singhvi",
-        "purpose": "Strengthening Panchayati Raj institutions.",
-        "recommendation": "Recommended constitutional recognition and empowerment of Gram Sabhas."
-      },
-      {
-        "name": "P.K. Thungon Committee",
-        "year": "1988",
-        "chairperson": "P.K. Thungon",
-        "purpose": "Examined constitutional status for local government.",
-        "recommendation": "Supported constitutional recognition of Panchayati Raj institutions."
-      },
-      {
-        "name": "Gadgil Committee — Panchayati Raj",
-        "year": "1988",
-        "chairperson": "V.N. Gadgil",
-        "purpose": "Proposals concerning Panchayati Raj and constitutional status.",
-        "recommendation": "Contributed to the debate preceding the 73rd Constitutional Amendment."
-      }
-    ]
-  },
-  {
-    "category": "Centre–State Relations",
-    "items": [
-      {
-        "name": "Dhar Commission",
-        "year": "1948",
-        "chairperson": "S.K. Dhar",
-        "purpose": "Examined the reorganisation of provinces.",
-        "recommendation": "Initially emphasised administrative convenience."
-      },
-      {
-        "name": "JVP Committee",
-        "year": "1948–49",
-        "chairperson": "Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya",
-        "purpose": "Examined linguistic reorganisation of states.",
-        "recommendation": "Opposed immediate reorganisation solely on linguistic grounds."
-      },
-      {
-        "name": "States Reorganisation Commission",
-        "year": "1953",
-        "chairperson": "Fazl Ali",
-        "purpose": "Examined the reorganisation of Indian states.",
-        "recommendation": "Recommended reorganisation; followed by the States Reorganisation Act, 1956."
-      },
-      {
-        "name": "Rajamannar Committee",
-        "year": "1969",
-        "chairperson": "P.V. Rajamannar",
-        "purpose": "Examined Centre–State relations.",
-        "recommendation": "Recommended greater autonomy for states."
-      },
-      {
-        "name": "Sarkaria Commission",
-        "year": "1983",
-        "chairperson": "Justice R.S. Sarkaria",
-        "purpose": "Reviewed Centre–State relations.",
-        "recommendation": "Recommended cooperative federalism and consultation with states."
-      },
-      {
-        "name": "Punchhi Commission",
-        "year": "2007",
-        "chairperson": "Justice M.M. Punchhi",
-        "purpose": "Reviewed Centre–State relations, including governors and emergency provisions.",
-        "recommendation": "Made recommendations on constitutional and intergovernmental relations."
-      }
-    ]
-  },
-  {
-    "category": "Administration & Governance",
-    "items": [
-      {
-        "name": "Gorwala Report",
-        "year": "1951",
-        "chairperson": "A.D. Gorwala",
-        "purpose": "Examined public administration and corruption.",
-        "recommendation": "Emphasised integrity and administrative efficiency."
-      },
-      {
-        "name": "Appleby Reports",
-        "year": "1953 and 1956",
-        "chairperson": "Paul H. Appleby",
-        "purpose": "Reviewed Indian public administration.",
-        "recommendation": "Recommended improvements in administrative organisation and management."
-      },
-      {
-        "name": "First Administrative Reforms Commission",
-        "year": "1966",
-        "chairperson": "Morarji Desai initially; later K. Hanumanthaiah",
-        "purpose": "Examined public administration reforms.",
-        "recommendation": "Produced reports on administration, personnel and institutional reform."
-      },
-      {
-        "name": "Santhanam Committee — Anti-corruption",
-        "year": "1962–64",
-        "chairperson": "K. Santhanam",
-        "purpose": "Examined prevention of corruption in public services.",
-        "recommendation": "Recommended stronger vigilance arrangements; contributed to the establishment of the CVC in 1964."
-      },
-      {
-        "name": "Hota Committee",
-        "year": "2004",
-        "chairperson": "P.C. Hota",
-        "purpose": "Reviewed civil service reforms.",
-        "recommendation": "Recommended improvements in civil service recruitment, performance and accountability."
-      },
-      {
-        "name": "Second Administrative Reforms Commission",
-        "year": "2005",
-        "chairperson": "Veerappa Moily",
-        "purpose": "Comprehensive review of public administration.",
-        "recommendation": "Produced 15 reports on governance and administrative reform."
-      }
-    ]
-  },
-  {
-    "category": "Social Justice & Commissions",
-    "items": [
-      {
-        "name": "First Backward Classes Commission",
-        "year": "1953",
-        "chairperson": "Kaka Kalelkar",
-        "purpose": "Identification of socially and educationally backward classes.",
-        "recommendation": "Submitted its report in 1955."
-      },
-      {
-        "name": "Mandal Commission",
-        "year": "1979",
-        "chairperson": "B.P. Mandal",
-        "purpose": "Identification of socially and educationally backward classes.",
-        "recommendation": "Submitted its report in 1980; recommended 27% reservation for OBCs in central services."
-      },
-      {
-        "name": "National Commission for Women",
-        "year": "Act: 1990; established: 1992",
-        "chairperson": "First chairperson: Jayanti Patnaik",
-        "purpose": "Review and protection of women's constitutional and legal safeguards.",
-        "recommendation": "Statutory body under the National Commission for Women Act, 1990."
-      },
-      {
-        "name": "National Commission for Minorities",
-        "year": "Act: 1992; operational: 1993",
-        "chairperson": "M.S. Qureshi (first chairperson)",
-        "purpose": "Safeguards for notified minority communities.",
-        "recommendation": "Statutory body under the National Commission for Minorities Act, 1992."
-      },
-      {
-        "name": "Sachar Committee",
-        "year": "2005",
-        "chairperson": "Justice Rajinder Sachar",
-        "purpose": "Socio-economic, educational and employment status of Muslims.",
-        "recommendation": "Submitted its report in 2006."
-      },
-      {
-        "name": "Ranganath Misra Commission",
-        "year": "2004",
-        "chairperson": "Justice Ranganath Misra",
-        "purpose": "Religious and linguistic minorities; socially and educationally backward sections.",
-        "recommendation": "Report submitted in 2007; examined reservation-related measures."
-      },
-      {
-        "name": "Rohini Commission",
-        "year": "2017",
-        "chairperson": "Justice G. Rohini",
-        "purpose": "Sub-categorisation of OBCs in the Central List.",
-        "recommendation": "Examined equitable distribution of reservation benefits."
-      },
-      {
-        "name": "Justice Verma Committee",
-        "year": "2012",
-        "chairperson": "Justice J.S. Verma",
-        "purpose": "Review of laws on sexual violence after the 2012 Delhi gang rape.",
-        "recommendation": "Submitted recommendations in 2013; informed the Criminal Law Amendment Act, 2013."
-      }
-    ]
-  },
-  {
-    "category": "Education",
-    "items": [
-      {
-        "name": "University Education Commission",
-        "year": "1948–49",
-        "chairperson": "Dr. S. Radhakrishnan",
-        "purpose": "Review of university education.",
-        "recommendation": "Recommendations on university standards and higher education."
-      },
-      {
-        "name": "Secondary Education Commission",
-        "year": "1952–53",
-        "chairperson": "A. Lakshmanaswami Mudaliar",
-        "purpose": "Review of secondary education.",
-        "recommendation": "Recommended diversification and improvement of secondary education."
-      },
-      {
-        "name": "Education Commission (Kothari)",
-        "year": "1964–66",
-        "chairperson": "D.S. Kothari",
-        "purpose": "Comprehensive review of education.",
-        "recommendation": "Recommended a common school system and the 10+2+3 structure."
-      },
-      {
-        "name": "Ramamurti Committee",
-        "year": "1990",
-        "chairperson": "Acharya Ramamurti",
-        "purpose": "Review of the National Policy on Education, 1986.",
-        "recommendation": "Recommended reforms emphasising equality and decentralisation."
-      },
-      {
-        "name": "Yash Pal Committee",
-        "year": "1993",
-        "chairperson": "Prof. Yash Pal",
-        "purpose": "Reduce the burden of school education.",
-        "recommendation": "Produced the report Learning Without Burden."
-      },
-      {
-        "name": "T.S.R. Subramanian Committee",
-        "year": "2015",
-        "chairperson": "T.S.R. Subramanian",
-        "purpose": "Review of the National Policy on Education.",
-        "recommendation": "Submitted recommendations for a new education policy."
-      },
-      {
-        "name": "Kasturirangan Committee",
-        "year": "2017",
-        "chairperson": "K. Kasturirangan",
-        "purpose": "Draft a new National Education Policy.",
-        "recommendation": "Submitted the draft NEP in 2019; NEP 2020 was adopted subsequently."
-      }
-    ]
-  },
-  {
-    "category": "Economy, Banking & Taxation",
-    "items": [
-      {
-        "name": "Chakravarty Committee",
-        "year": "1982",
-        "chairperson": "Sukhamoy Chakravarty",
-        "purpose": "Review of monetary system.",
-        "recommendation": "Examined monetary policy and monetary management."
-      },
-      {
-        "name": "Narasimham Committee I",
-        "year": "1991",
-        "chairperson": "M. Narasimham",
-        "purpose": "Financial and banking sector reforms.",
-        "recommendation": "Recommended banking-sector liberalisation and prudential reforms."
-      },
-      {
-        "name": "Chelliah Tax Reforms Committee",
-        "year": "1991",
-        "chairperson": "Raja J. Chelliah",
-        "purpose": "Direct and indirect tax reforms.",
-        "recommendation": "Recommended rationalisation of India's tax structure."
-      },
-      {
-        "name": "Tarapore Committee I",
-        "year": "1997",
-        "chairperson": "S.S. Tarapore",
-        "purpose": "Capital account convertibility.",
-        "recommendation": "Set out conditions and a roadmap for capital account convertibility."
-      },
-      {
-        "name": "Narasimham Committee II",
-        "year": "1998",
-        "chairperson": "M. Narasimham",
-        "purpose": "Further banking-sector reforms.",
-        "recommendation": "Recommended stronger banks, asset-quality improvements and consolidation."
-      },
-      {
-        "name": "Kelkar Task Force",
-        "year": "2002",
-        "chairperson": "Vijay Kelkar",
-        "purpose": "Direct and indirect tax reforms.",
-        "recommendation": "Recommended tax-base broadening and tax-system simplification."
-      },
-      {
-        "name": "Kelkar Committee — FRBM",
-        "year": "2004",
-        "chairperson": "Vijay Kelkar",
-        "purpose": "Fiscal consolidation and implementation of fiscal responsibility.",
-        "recommendation": "Made recommendations concerning fiscal discipline and the FRBM framework."
-      },
-      {
-        "name": "Tarapore Committee II",
-        "year": "2006",
-        "chairperson": "S.S. Tarapore",
-        "purpose": "Roadmap for fuller capital account convertibility.",
-        "recommendation": "Suggested a phased approach subject to macroeconomic conditions."
-      },
-      {
-        "name": "Raghuram Rajan Committee",
-        "year": "2008",
-        "chairperson": "Raghuram G. Rajan",
-        "purpose": "Financial-sector reforms.",
-        "recommendation": "Submitted A Hundred Small Steps."
-      },
-      {
-        "name": "Urjit Patel Committee",
-        "year": "2013",
-        "chairperson": "Urjit Patel",
-        "purpose": "Monetary policy framework.",
-        "recommendation": "Recommended inflation targeting and a monetary policy committee framework."
-      },
-      {
-        "name": "Nachiket Mor Committee",
-        "year": "2013",
-        "chairperson": "Nachiket Mor",
-        "purpose": "Financial inclusion.",
-        "recommendation": "Recommended universal access to banking and financial services."
-      },
-      {
-        "name": "N.K. Singh Committee",
-        "year": "2016",
-        "chairperson": "N.K. Singh",
-        "purpose": "Review of the FRBM framework.",
-        "recommendation": "Recommended a debt-based fiscal framework."
-      }
-    ]
-  },
-  {
-    "category": "Agriculture & Environment",
-    "items": [
-      {
-        "name": "Royal Commission on Agriculture",
-        "year": "1926",
-        "chairperson": "Lord Linlithgow",
-        "purpose": "Review of agriculture in British India.",
-        "recommendation": "Submitted recommendations on agricultural research, education and development."
-      },
-      {
-        "name": "National Commission on Agriculture",
-        "year": "1970",
-        "chairperson": "M.S. Swaminathan",
-        "purpose": "Comprehensive review of Indian agriculture.",
-        "recommendation": "Submitted its report in 1976; addressed agricultural development and productivity."
-      },
-      {
-        "name": "National Commission on Farmers",
-        "year": "2004",
-        "chairperson": "M.S. Swaminathan",
-        "purpose": "Farmers' distress and agricultural reforms.",
-        "recommendation": "Recommended measures including remunerative prices and farmer welfare."
-      },
-      {
-        "name": "Western Ghats Ecology Expert Panel",
-        "year": "2010",
-        "chairperson": "Madhav Gadgil",
-        "purpose": "Ecological assessment of the Western Ghats.",
-        "recommendation": "Submitted its report in 2011; recommended graded ecological protection."
-      },
-      {
-        "name": "High-Level Working Group on Western Ghats",
-        "year": "2012",
-        "chairperson": "K. Kasturirangan",
-        "purpose": "Review of the Gadgil panel recommendations.",
-        "recommendation": "Submitted its report in 2013; proposed distinguishing natural and cultural landscapes."
-      },
-      {
-        "name": "Ashok Dalwai Committee",
-        "year": "2016",
-        "chairperson": "Ashok Dalwai",
-        "purpose": "Doubling farmers' income.",
-        "recommendation": "Developed a roadmap for improving farmers' income by 2022."
-      }
-    ]
-  },
-  {
-    "category": "Police, Elections & Other Reforms",
-    "items": [
-      {
-        "name": "Gore Committee",
-        "year": "1971–73",
-        "chairperson": "D.P. Gore",
-        "purpose": "Police training.",
-        "recommendation": "Recommended improvements in police training."
-      },
-      {
-        "name": "National Police Commission",
-        "year": "1977",
-        "chairperson": "Dharam Vira",
-        "purpose": "Police organisation and reforms.",
-        "recommendation": "Submitted reports on police accountability, autonomy and organisation."
-      },
-      {
-        "name": "Ribeiro Committee",
-        "year": "1998",
-        "chairperson": "Julio Ribeiro",
-        "purpose": "Police reforms.",
-        "recommendation": "Recommended implementation of earlier police reform proposals."
-      },
-      {
-        "name": "Padmanabhaiah Committee",
-        "year": "2000",
-        "chairperson": "K. Padmanabhaiah",
-        "purpose": "Police reforms.",
-        "recommendation": "Recommended improvements in police recruitment, training and organisation."
-      },
-      {
-        "name": "Malimath Committee",
-        "year": "2000–03",
-        "chairperson": "Justice V.S. Malimath",
-        "purpose": "Criminal justice system reforms.",
-        "recommendation": "Recommended changes to criminal procedure and the justice system."
-      },
-      {
-        "name": "Tarkunde Committee",
-        "year": "1974",
-        "chairperson": "V.M. Tarkunde",
-        "purpose": "Electoral reforms.",
-        "recommendation": "Recommended measures including electoral participation and reform."
-      },
-      {
-        "name": "Dinesh Goswami Committee",
-        "year": "1990",
-        "chairperson": "Dinesh Goswami",
-        "purpose": "Electoral reforms.",
-        "recommendation": "Recommended changes concerning election expenditure, disqualification and election procedures."
-      },
-      {
-        "name": "Vohra Committee",
-        "year": "1993",
-        "chairperson": "N.N. Vohra",
-        "purpose": "Criminalisation of politics.",
-        "recommendation": "Examined the nexus among criminals, politicians and bureaucrats."
-      },
-      {
-        "name": "Indrajit Gupta Committee",
-        "year": "1998",
-        "chairperson": "Indrajit Gupta",
-        "purpose": "State funding of elections.",
-        "recommendation": "Recommended limited state funding of recognised political parties."
-      },
-      {
-        "name": "Shanta Kumar Committee",
-        "year": "2015",
-        "chairperson": "Shanta Kumar",
-        "purpose": "Restructuring the Food Corporation of India.",
-        "recommendation": "Recommended changes to FCI operations, procurement and food distribution."
-      }
-    ]
-  },
-  {
-    "category": "Institutions & Constitutional Articles",
-    "items": [
-      {
-        "name": "Election Commission of India",
-        "year": "Article 324",
-        "chairperson": "Constitutional body",
-        "purpose": "Superintendence, direction and control of elections.",
-        "recommendation": "Constitutional authority under Article 324."
-      },
-      {
-        "name": "Finance Commission",
-        "year": "Article 280",
-        "chairperson": "Constitutional body",
-        "purpose": "Recommend distribution of tax revenues between Union and states.",
-        "recommendation": "Normally constituted every five years."
-      },
-      {
-        "name": "Comptroller and Auditor General",
-        "year": "Article 148",
-        "chairperson": "Constitutional authority",
-        "purpose": "Audit of Union and state government accounts.",
-        "recommendation": "Independent constitutional audit authority."
-      },
-      {
-        "name": "Union Public Service Commission",
-        "year": "Articles 315–323",
-        "chairperson": "Constitutional body",
-        "purpose": "Recruitment and related advisory functions for Union services.",
-        "recommendation": "Constitutional body."
-      },
-      {
-        "name": "National Commission for Scheduled Castes",
-        "year": "Article 338",
-        "chairperson": "Constitutional commission",
-        "purpose": "Safeguards for Scheduled Castes.",
-        "recommendation": "Separate constitutional commission after the 89th Amendment."
-      },
-      {
-        "name": "National Commission for Scheduled Tribes",
-        "year": "Article 338A",
-        "chairperson": "Constitutional commission",
-        "purpose": "Safeguards for Scheduled Tribes.",
-        "recommendation": "Separate constitutional commission from 2004."
-      },
-      {
-        "name": "National Commission for Backward Classes",
-        "year": "Article 338B",
-        "chairperson": "Constitutional commission",
-        "purpose": "Safeguards for socially and educationally backward classes.",
-        "recommendation": "Constitutional status through the 102nd Amendment, 2018."
-      },
-      {
-        "name": "GST Council",
-        "year": "Article 279A",
-        "chairperson": "Union Finance Minister chairs it",
-        "purpose": "Recommend GST-related matters.",
-        "recommendation": "Constitutional body created through the 101st Amendment."
-      },
-      {
-        "name": "NITI Aayog",
-        "year": "2015 (1 January)",
-        "chairperson": "Prime Minister of India",
-        "purpose": "Policy think tank and cooperative federalism.",
-        "recommendation": "Replaced the Planning Commission."
-      }
-    ]
-  }
+ {
+  "category": "Panchayati Raj",
+  "items": [
+   {
+    "name": "Balwant Rai Mehta Committee",
+    "year": "1957",
+    "chairperson": "Balwant Rai Mehta",
+    "purpose": "Review of the Community Development Programme and National Extension Service.",
+    "recommendation": "Recommended a three-tier Panchayati Raj system.",
+    "memory_story": "1957: “57 gaon ki awaaz” — Balwant bhai gaon se block aur district tak teen seedhiyan banate hain: Gram, Block, District. Isliye 3-tier Panchayati Raj.",
+    "date_details": "Committee appointed in January 1957; report submitted in November 1957. Panchayati Raj was inaugurated at Nagaur on 2 October 1959 (implementation milestone, not committee year)."
+   },
+   {
+    "name": "Santhanam Committee — Panchayat Finance",
+    "year": "1963",
+    "chairperson": "K. Santhanam",
+    "purpose": "Examined the financial resources of Panchayati Raj institutions.",
+    "recommendation": "Recommendations focused on strengthening Panchayat finances.",
+    "memory_story": "1963: “63 rupaye ka Panchayat budget” — Santhanam ji hisaab-kitaab kholkar poochte hain: gaon ki Panchayat ke paas paisa kahan se aayega? Yaad rakho: finance.",
+    "date_details": "Exam year/date label: 1963. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Ashok Mehta Committee",
+    "year": "1977",
+    "chairperson": "Ashok Mehta",
+    "purpose": "Review of Panchayati Raj.",
+    "recommendation": "Recommended a two-tier system: Mandal Panchayat and Zila Parishad.",
+    "memory_story": "1977: Emergency ke baad “77 mein Ashok ne 2 manzila building banayi” — Mandal Panchayat + Zila Parishad. Yaad: 2-tier.",
+    "date_details": "Appointed in December 1977; report submitted in August 1978. 1977 is the formation year."
+   },
+   {
+    "name": "G.V.K. Rao Committee",
+    "year": "1985",
+    "chairperson": "G.V.K. Rao",
+    "purpose": "Review of rural development and administration.",
+    "recommendation": "Recommended a central role for Zila Parishads in rural development.",
+    "memory_story": "1985: “85 gaon ka vikas, district se” — Rao ji Zila Parishad ko rural development ka main control room banate hain.",
+    "date_details": "Set up in 1985; report submitted in 1985."
+   },
+   {
+    "name": "L.M. Singhvi Committee",
+    "year": "1986",
+    "chairperson": "L.M. Singhvi",
+    "purpose": "Strengthening Panchayati Raj institutions.",
+    "recommendation": "Recommended constitutional recognition and empowerment of Gram Sabhas.",
+    "memory_story": "1986: “86 par Singhvi ne Constitution ka stamp lagwaya” — Panchayat ko constitutional recognition aur Gram Sabha ko jaan.",
+    "date_details": "Set up in 1986; report submitted in 1986."
+   },
+   {
+    "name": "P.K. Thungon Committee",
+    "year": "1988",
+    "chairperson": "P.K. Thungon",
+    "purpose": "Examined constitutional status for local government.",
+    "recommendation": "Supported constitutional recognition of Panchayati Raj institutions.",
+    "memory_story": "1988: “88 ke do gol chakkar = local bodies ke do levels” — Thungon constitutional status ki baat ko aage badhate hain.",
+    "date_details": "Exam year/date label: 1988. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Gadgil Committee — Panchayati Raj",
+    "year": "1988",
+    "chairperson": "V.N. Gadgil",
+    "purpose": "Proposals concerning Panchayati Raj and constitutional status.",
+    "recommendation": "Contributed to the debate preceding the 73rd Constitutional Amendment.",
+    "memory_story": "1988: “88 mein Gadgil ne gaon ki governance ko Constitution ke gate tak pahunchaya” — Panchayati Raj ko constitutional backing ki debate.",
+    "date_details": "Exam year/date label: 1988. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   }
+  ]
+ },
+ {
+  "category": "Centre–State Relations",
+  "items": [
+   {
+    "name": "Dhar Commission",
+    "year": "1948",
+    "chairperson": "S.K. Dhar",
+    "purpose": "Examined the reorganisation of provinces.",
+    "recommendation": "Initially emphasised administrative convenience.",
+    "memory_story": "1948: “Azadi ke turant baad Dhar ne map aur ruler uthaya” — pehle language nahi, administrative convenience se provinces ko dekho.",
+    "date_details": "Exam year/date label: 1948. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "JVP Committee",
+    "year": "1948–49",
+    "chairperson": "Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya",
+    "purpose": "Examined linguistic reorganisation of states.",
+    "recommendation": "Opposed immediate reorganisation solely on linguistic grounds.",
+    "memory_story": "1948–49: “JVP = Jawahar, Vallabh, Pattabhi” — teen neta bolte hain: linguistic states ka faisla abhi jaldi mein mat karo.",
+    "date_details": "Exam year/date label: 1948–49. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "States Reorganisation Commission",
+    "year": "1953",
+    "chairperson": "Fazl Ali",
+    "purpose": "Examined the reorganisation of Indian states.",
+    "recommendation": "Recommended reorganisation; followed by the States Reorganisation Act, 1956.",
+    "memory_story": "1953: “53 ka map-table” — Fazl Ali states ka map dobara arrange karte hain; result aage 1956 Act.",
+    "date_details": "Commission constituted on 22 December 1953; report submitted on 30 September 1955; States Reorganisation Act passed in 1956."
+   },
+   {
+    "name": "Rajamannar Committee",
+    "year": "1969",
+    "chairperson": "P.V. Rajamannar",
+    "purpose": "Examined Centre–State relations.",
+    "recommendation": "Recommended greater autonomy for states.",
+    "memory_story": "1969: “69 mein Rajamannar ne Centre ko kaha: States ko zyada space do” — Centre–State autonomy.",
+    "date_details": "Exam year/date label: 1969. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Sarkaria Commission",
+    "year": "1983",
+    "chairperson": "Justice R.S. Sarkaria",
+    "purpose": "Reviewed Centre–State relations.",
+    "recommendation": "Recommended cooperative federalism and consultation with states.",
+    "memory_story": "1983: “83 = Sarkaria ka Centre-State sambandh” — Sarkaria dono sarkaron ko baithakar federal relations sudharne ko kehte hain.",
+    "date_details": "Set up in June 1983; report submitted in 1988. 1983 is the constitution year."
+   },
+   {
+    "name": "Punchhi Commission",
+    "year": "2007",
+    "chairperson": "Justice M.M. Punchhi",
+    "purpose": "Reviewed Centre–State relations, including governors and emergency provisions.",
+    "recommendation": "Made recommendations on constitutional and intergovernmental relations.",
+    "memory_story": "2007: “07 mein Punchhi ne Governor ki file punch ki” — Governor, Centre–State relations aur emergency provisions yaad rakho.",
+    "date_details": "Constituted on 27 April 2007; report submitted in 2010."
+   }
+  ]
+ },
+ {
+  "category": "Administration & Governance",
+  "items": [
+   {
+    "name": "Gorwala Report",
+    "year": "1951",
+    "chairperson": "A.D. Gorwala",
+    "purpose": "Examined public administration and corruption.",
+    "recommendation": "Emphasised integrity and administrative efficiency.",
+    "memory_story": "1951: “51 mein Gorwala ne office ki safai shuru ki” — corruption hatao, administration mein integrity lao.",
+    "date_details": "Exam year/date label: 1951. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Appleby Reports",
+    "year": "1953 and 1956",
+    "chairperson": "Paul H. Appleby",
+    "purpose": "Reviewed Indian public administration.",
+    "recommendation": "Recommended improvements in administrative organisation and management.",
+    "memory_story": "1953 & 1956: “Apple ke do bite — 53 aur 56” — Appleby ne Indian administration ko do baar review kiya; organisation aur management sudharo.",
+    "date_details": "Exam year/date label: 1953 and 1956. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "First Administrative Reforms Commission",
+    "year": "1966",
+    "chairperson": "Morarji Desai initially; later K. Hanumanthaiah",
+    "purpose": "Examined public administration reforms.",
+    "recommendation": "Produced reports on administration, personnel and institutional reform.",
+    "memory_story": "1966: “66 mein pehla ARC, pehle Morarji” — administration ki poori machine ka overhaul; baad mein Hanumanthaiah chairman bane.",
+    "date_details": "Set up on 5 January 1966. Morarji Desai was first chairman; K. Hanumanthaiah succeeded him in 1967."
+   },
+   {
+    "name": "Santhanam Committee — Anti-corruption",
+    "year": "1962–64",
+    "chairperson": "K. Santhanam",
+    "purpose": "Examined prevention of corruption in public services.",
+    "recommendation": "Recommended stronger vigilance arrangements; contributed to the establishment of the CVC in 1964.",
+    "memory_story": "1962–64: “62 se 64 tak Santhanam ne corruption ki file kholi” — vigilance mazboot; 1964 mein CVC ka establishment yaad rakho.",
+    "date_details": "Exam year/date label: 1962–64. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Hota Committee",
+    "year": "2004",
+    "chairperson": "P.C. Hota",
+    "purpose": "Reviewed civil service reforms.",
+    "recommendation": "Recommended improvements in civil service recruitment, performance and accountability.",
+    "memory_story": "2004: “04 mein Hota ne civil service ko hot-seat par bithaya” — recruitment, performance aur accountability ko better karo.",
+    "date_details": "Exam year/date label: 2004. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Second Administrative Reforms Commission",
+    "year": "2005",
+    "chairperson": "Veerappa Moily",
+    "purpose": "Comprehensive review of public administration.",
+    "recommendation": "Produced 15 reports on governance and administrative reform.",
+    "memory_story": "2005: “05 mein Moily ne ARC ka second volume khola” — Veerappa Moily; governance reforms, 15 reports.",
+    "date_details": "Constituted on 31 August 2005; chaired by Veerappa Moily."
+   }
+  ]
+ },
+ {
+  "category": "Social Justice & Commissions",
+  "items": [
+   {
+    "name": "First Backward Classes Commission",
+    "year": "1953",
+    "chairperson": "Kaka Kalelkar",
+    "purpose": "Identification of socially and educationally backward classes.",
+    "recommendation": "Submitted its report in 1955.",
+    "memory_story": "1953: “53 mein Kaka ne pichhde vargon ki list banayi” — Kaka Kalelkar = first Backward Classes Commission; report 1955.",
+    "date_details": "Appointed on 29 January 1953; report submitted in March 1955."
+   },
+   {
+    "name": "Mandal Commission",
+    "year": "1979",
+    "chairperson": "B.P. Mandal",
+    "purpose": "Identification of socially and educationally backward classes.",
+    "recommendation": "Submitted its report in 1980; recommended 27% reservation for OBCs in central services.",
+    "memory_story": "1979: “79 mein Mandal ne OBC ka mandal khola; 80 mein report” — 27% OBC reservation recommendation. 1979 setup, 1980 report.",
+    "date_details": "Appointed on 1 January 1979; report submitted on 31 December 1980; 27% OBC reservation recommendation later implemented by the Union in 1990."
+   },
+   {
+    "name": "National Commission for Women",
+    "year": "Act: 1990; established: 1992",
+    "chairperson": "First chairperson: Jayanti Patnaik",
+    "purpose": "Review and protection of women's constitutional and legal safeguards.",
+    "recommendation": "Statutory body under the National Commission for Women Act, 1990.",
+    "memory_story": "1990 Act, 1992 Commission: “90 mein kanoon bana, 92 mein commission aaya” — women safeguards; first chairperson Jayanti Patnaik.",
+    "date_details": "NCW Act enacted on 30 August 1990; Commission established on 31 January 1992."
+   },
+   {
+    "name": "National Commission for Minorities",
+    "year": "Act: 1992; operational: 1993",
+    "chairperson": "First statutory Commission: M.S. Qureshi (verify name against official roster before exam use)",
+    "purpose": "Safeguards for notified minority communities.",
+    "recommendation": "Statutory body under the National Commission for Minorities Act, 1992.",
+    "memory_story": "1992 Act, 1993 statutory body: “92 mein Act, 93 mein body on duty” — notified minorities ke safeguards.",
+    "date_details": "NCM Act enacted on 17 May 1992; first statutory Commission set up on 17 May 1993."
+   },
+   {
+    "name": "Sachar Committee",
+    "year": "2005",
+    "chairperson": "Justice Rajinder Sachar",
+    "purpose": "Socio-economic, educational and employment status of Muslims.",
+    "recommendation": "Submitted its report in 2006.",
+    "memory_story": "2005 setup, 2006 report: “05 mein Sachar ne survey shuru, 06 mein report” — Muslims ki socio-economic, education aur employment position.",
+    "date_details": "Constituted on 9 March 2005; report submitted on 30 November 2006."
+   },
+   {
+    "name": "Ranganath Misra Commission",
+    "year": "2004",
+    "chairperson": "Justice Ranganath Misra",
+    "purpose": "Religious and linguistic minorities; socially and educationally backward sections.",
+    "recommendation": "Report submitted in 2007; examined reservation-related measures.",
+    "memory_story": "2004 setup, 2007 report: “04 mein Misra ne inquiry shuru, 07 mein report di” — religious/linguistic minorities aur reservation-related questions.",
+    "date_details": "Constituted on 29 October 2004; report submitted on 21 May 2007."
+   },
+   {
+    "name": "Rohini Commission",
+    "year": "2017",
+    "chairperson": "Justice G. Rohini",
+    "purpose": "Sub-categorisation of OBCs in the Central List.",
+    "recommendation": "Examined equitable distribution of reservation benefits.",
+    "memory_story": "2017: “17 mein Rohini ne OBC quota ko sub-categories mein baanta” — OBC sub-categorisation, benefits ka fair distribution.",
+    "date_details": "Constituted on 2 October 2017; its mandate concerned sub-categorisation of OBCs in the Central List."
+   },
+   {
+    "name": "Justice Verma Committee",
+    "year": "2012",
+    "chairperson": "Justice J.S. Verma",
+    "purpose": "Review of laws on sexual violence after the 2012 Delhi gang rape.",
+    "recommendation": "Submitted recommendations in 2013; informed the Criminal Law Amendment Act, 2013.",
+    "memory_story": "2012 setup, 2013 report: “12 mein Verma committee bani, 13 mein recommendations aayi” — sexual violence laws and criminal law reform.",
+    "date_details": "Constituted on 23 December 2012; report submitted on 23 January 2013."
+   }
+  ]
+ },
+ {
+  "category": "Education",
+  "items": [
+   {
+    "name": "University Education Commission",
+    "year": "1948–49",
+    "chairperson": "Dr. S. Radhakrishnan",
+    "purpose": "Review of university education.",
+    "recommendation": "Recommendations on university standards and higher education.",
+    "memory_story": "1948–49: “Azadi ke baad pehli university class — Radhakrishnan sir” — university education ka review.",
+    "date_details": "Appointed in 1948; report submitted in 1949."
+   },
+   {
+    "name": "Secondary Education Commission",
+    "year": "1952–53",
+    "chairperson": "A. Lakshmanaswami Mudaliar",
+    "purpose": "Review of secondary education.",
+    "recommendation": "Recommended diversification and improvement of secondary education.",
+    "memory_story": "1952–53: “52–53 mein Mudaliar school ki secondary class sambhalte hain” — secondary education ko diversify aur improve karo.",
+    "date_details": "Appointed in September 1952; report submitted in 1953."
+   },
+   {
+    "name": "Education Commission (Kothari)",
+    "year": "1964–66",
+    "chairperson": "D.S. Kothari",
+    "purpose": "Comprehensive review of education.",
+    "recommendation": "Recommended a common school system and the 10+2+3 structure.",
+    "memory_story": "1964–66: “64 mein commission, 66 mein report; Kothari ne class ko 10+2+3 mein set kiya” — national education pattern.",
+    "date_details": "Appointed on 14 July 1964; report submitted in 1966. Hence the standard label 1964–66."
+   },
+   {
+    "name": "Ramamurti Committee",
+    "year": "1990",
+    "chairperson": "Acharya Ramamurti",
+    "purpose": "Review of the National Policy on Education, 1986.",
+    "recommendation": "Recommended reforms emphasising equality and decentralisation.",
+    "memory_story": "1990: “90 mein Ramamurti ne 1986 wali Education Policy ko re-check kiya” — equality, decentralisation aur review.",
+    "date_details": "Exam year/date label: 1990. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Yash Pal Committee",
+    "year": "1993",
+    "chairperson": "Prof. Yash Pal",
+    "purpose": "Reduce the burden of school education.",
+    "recommendation": "Produced the report Learning Without Burden.",
+    "memory_story": "1993 report: “93 mein Yash Pal ne school bag halka kiya” — Learning Without Burden; ratta aur curriculum overload kam.",
+    "date_details": "National Advisory Committee constituted in 1992; Learning Without Burden report submitted in 1993."
+   },
+   {
+    "name": "T.S.R. Subramanian Committee",
+    "year": "2015",
+    "chairperson": "T.S.R. Subramanian",
+    "purpose": "Review of the National Policy on Education.",
+    "recommendation": "Submitted recommendations for a new education policy.",
+    "memory_story": "2015: “15 mein Subramanian ne nayi Education Policy ka draft-work kiya” — education policy review; recommendations.",
+    "date_details": "Exam year/date label: 2015. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Kasturirangan Committee",
+    "year": "2017",
+    "chairperson": "K. Kasturirangan",
+    "purpose": "Draft a new National Education Policy.",
+    "recommendation": "Submitted the draft NEP in 2019; NEP 2020 was adopted subsequently.",
+    "memory_story": "2017 setup, 2019 draft: “17 mein committee bani, 19 mein draft nikla; 20 mein NEP” — NEP 2020 ka sequence.",
+    "date_details": "Committee constituted in June 2017; draft NEP submitted in 2019; NEP 2020 approved on 29 July 2020."
+   }
+  ]
+ },
+ {
+  "category": "Economy, Banking & Taxation",
+  "items": [
+   {
+    "name": "Chakravarty Committee",
+    "year": "1982",
+    "chairperson": "Sukhamoy Chakravarty",
+    "purpose": "Review of monetary system.",
+    "recommendation": "Examined monetary policy and monetary management.",
+    "memory_story": "1982: “82 mein Chakravarty ne money ka chakra ghumaya” — monetary system aur monetary policy review.",
+    "date_details": "Exam year/date label: 1982. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Narasimham Committee I",
+    "year": "1991",
+    "chairperson": "M. Narasimham",
+    "purpose": "Financial and banking sector reforms.",
+    "recommendation": "Recommended banking-sector liberalisation and prudential reforms.",
+    "memory_story": "1991: “91 mein Narasimham ne banking ka pehla operation kiya” — financial-sector/banking reforms phase I.",
+    "date_details": "Set up in August 1991; report submitted in November 1991."
+   },
+   {
+    "name": "Chelliah Tax Reforms Committee",
+    "year": "1991",
+    "chairperson": "Raja J. Chelliah",
+    "purpose": "Direct and indirect tax reforms.",
+    "recommendation": "Recommended rationalisation of India's tax structure.",
+    "memory_story": "1991: “91 mein Chelliah ne tax ki cheezein simplify ki” — direct aur indirect tax reforms.",
+    "date_details": "Exam year/date label: 1991. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Tarapore Committee I",
+    "year": "1997",
+    "chairperson": "S.S. Tarapore",
+    "purpose": "Capital account convertibility.",
+    "recommendation": "Set out conditions and a roadmap for capital account convertibility.",
+    "memory_story": "1997: “97 mein Tarapore ne capital account ka gate khola — pehla roadmap” — capital account convertibility.",
+    "date_details": "Set up in February 1997; report submitted in May 1997."
+   },
+   {
+    "name": "Narasimham Committee II",
+    "year": "1998",
+    "chairperson": "M. Narasimham",
+    "purpose": "Further banking-sector reforms.",
+    "recommendation": "Recommended stronger banks, asset-quality improvements and consolidation.",
+    "memory_story": "1998: “98 mein Narasimham wapas bank mein — second round” — banking reforms phase II; stronger banks and asset quality.",
+    "date_details": "Set up in December 1997; report submitted in April 1998."
+   },
+   {
+    "name": "Kelkar Task Force",
+    "year": "2002",
+    "chairperson": "Vijay Kelkar",
+    "purpose": "Direct and indirect tax reforms.",
+    "recommendation": "Recommended tax-base broadening and tax-system simplification.",
+    "memory_story": "2002: “02 mein Kelkar ne tax ka calculator nikala” — direct/indirect tax reforms, tax base broadening.",
+    "date_details": "Exam year/date label: 2002. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Kelkar Committee — FRBM",
+    "year": "2004",
+    "chairperson": "Vijay Kelkar",
+    "purpose": "Fiscal consolidation and implementation of fiscal responsibility.",
+    "recommendation": "Made recommendations concerning fiscal discipline and the FRBM framework.",
+    "memory_story": "2004: “04 mein Kelkar ne budget ki belt tight ki” — FRBM implementation, fiscal discipline; report July 2004.",
+    "date_details": "Task Force constituted on 18 February 2004; report released in July 2004."
+   },
+   {
+    "name": "Tarapore Committee II",
+    "year": "2006",
+    "chairperson": "S.S. Tarapore",
+    "purpose": "Roadmap for fuller capital account convertibility.",
+    "recommendation": "Suggested a phased approach subject to macroeconomic conditions.",
+    "memory_story": "2006: “06 mein Tarapore ne capital gate ka second review kiya” — fuller capital account convertibility, phased conditions.",
+    "date_details": "Set up in 2006; report submitted in July 2006."
+   },
+   {
+    "name": "Raghuram Rajan Committee",
+    "year": "2008",
+    "chairperson": "Raghuram G. Rajan",
+    "purpose": "Financial-sector reforms.",
+    "recommendation": "Submitted A Hundred Small Steps.",
+    "memory_story": "2008: “08 mein Rajan ne finance ke 100 chhote steps likhe” — A Hundred Small Steps; financial-sector reforms.",
+    "date_details": "Exam year/date label: 2008. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Urjit Patel Committee",
+    "year": "2013",
+    "chairperson": "Urjit Patel",
+    "purpose": "Monetary policy framework.",
+    "recommendation": "Recommended inflation targeting and a monetary policy committee framework.",
+    "memory_story": "2013: “13 mein Patel ne inflation ko target par rakha” — inflation targeting and MPC framework.",
+    "date_details": "Exam year/date label: 2013. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Nachiket Mor Committee",
+    "year": "2013",
+    "chairperson": "Nachiket Mor",
+    "purpose": "Financial inclusion.",
+    "recommendation": "Recommended universal access to banking and financial services.",
+    "memory_story": "2013: “13 mein Mor har ghar tak bank ka door” — universal banking and financial inclusion.",
+    "date_details": "Exam year/date label: 2013. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "N.K. Singh Committee",
+    "year": "2016",
+    "chairperson": "N.K. Singh",
+    "purpose": "Review of the FRBM framework.",
+    "recommendation": "Recommended a debt-based fiscal framework.",
+    "memory_story": "2016: “16 mein Singh ne fiscal deficit ka hisaab aur debt ka target set kiya” — FRBM review, debt anchor.",
+    "date_details": "Exam year/date label: 2016. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   }
+  ]
+ },
+ {
+  "category": "Agriculture & Environment",
+  "items": [
+   {
+    "name": "Royal Commission on Agriculture",
+    "year": "1926",
+    "chairperson": "Lord Linlithgow",
+    "purpose": "Review of agriculture in British India.",
+    "recommendation": "Submitted recommendations on agricultural research, education and development.",
+    "memory_story": "1926: “26 mein British India ki kheti par Royal report” — agriculture, research, education and development.",
+    "date_details": "Exam year/date label: 1926. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "National Commission on Agriculture",
+    "year": "1970",
+    "chairperson": "N.R. Mirdha",
+    "purpose": "Comprehensive review of Indian agriculture and agricultural development.",
+    "recommendation": "Submitted a 15-volume report in 1976 covering agricultural policy, production, research, extension, forestry, fisheries and rural development.",
+    "memory_story": "1970 setup, 1976 report: “70 mein Mirdha commission bana, 76 mein 15-volume report” — agriculture policy and development. Note: chairman N.R. Mirdha, not M.S. Swaminathan.",
+    "date_details": "Set up in 1970 under N.R. Mirdha; final report submitted in 1976. Chairman correction: N.R. Mirdha (not M.S. Swaminathan)."
+   },
+   {
+    "name": "National Commission on Farmers",
+    "year": "2004",
+    "chairperson": "M.S. Swaminathan",
+    "purpose": "Farmers' distress and agricultural reforms.",
+    "recommendation": "Recommended measures including remunerative prices and farmer welfare.",
+    "memory_story": "2004–06: “04 mein Swaminathan farmers ki sunwai shuru, 06 tak reports” — farmers’ distress, income, costs and welfare.",
+    "date_details": "Constituted on 18 November 2004 under M.S. Swaminathan; reports submitted between December 2004 and April 2006."
+   },
+   {
+    "name": "Western Ghats Ecology Expert Panel",
+    "year": "2010",
+    "chairperson": "Madhav Gadgil",
+    "purpose": "Ecological assessment of the Western Ghats.",
+    "recommendation": "Submitted its report in 2011; recommended graded ecological protection.",
+    "memory_story": "2010 setup, 2011 report: “10 mein Gadgil ghats chadhe, 11 mein ecology report laaye” — Western Ghats ecological protection.",
+    "date_details": "Constituted in March 2010; Gadgil report submitted in August 2011."
+   },
+   {
+    "name": "High-Level Working Group on Western Ghats",
+    "year": "2012",
+    "chairperson": "K. Kasturirangan",
+    "purpose": "Review of the Gadgil panel recommendations.",
+    "recommendation": "Submitted its report in 2013; proposed distinguishing natural and cultural landscapes.",
+    "memory_story": "2012 setup, 2013 report: “12 mein Kasturirangan ne review liya, 13 mein report” — Western Ghats; natural vs cultural landscape distinction.",
+    "date_details": "Constituted in August 2012; Kasturirangan report submitted in April 2013."
+   },
+   {
+    "name": "Ashok Dalwai Committee",
+    "year": "2016",
+    "chairperson": "Ashok Dalwai",
+    "purpose": "Doubling farmers' income.",
+    "recommendation": "Developed a roadmap for improving farmers' income by 2022.",
+    "memory_story": "2016: “16 mein Dalwai ka target: farmers ki income double by 2022” — doubling farmers’ income roadmap.",
+    "date_details": "Exam year/date label: 2016. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   }
+  ]
+ },
+ {
+  "category": "Police, Elections & Other Reforms",
+  "items": [
+   {
+    "name": "Gore Committee",
+    "year": "1971–73",
+    "chairperson": "D.P. Gore",
+    "purpose": "Police training.",
+    "recommendation": "Recommended improvements in police training.",
+    "memory_story": "1971–73: “71 se 73 police ko training do” — Gore = police training, not general police restructuring.",
+    "date_details": "Exam year/date label: 1971–73. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "National Police Commission",
+    "year": "1977",
+    "chairperson": "Dharam Vira",
+    "purpose": "Police organisation and reforms.",
+    "recommendation": "Submitted reports on police accountability, autonomy and organisation.",
+    "memory_story": "1977: “77 mein Dharam Vira ne police reform ki file kholi” — police autonomy, accountability and organisation.",
+    "date_details": "Set up in 1977; submitted eight reports between 1979 and 1981."
+   },
+   {
+    "name": "Ribeiro Committee",
+    "year": "1998",
+    "chairperson": "Julio Ribeiro",
+    "purpose": "Police reforms.",
+    "recommendation": "Recommended implementation of earlier police reform proposals.",
+    "memory_story": "1998: “98 mein Ribeiro ne purane police reform notes ko revive kiya” — implementation of earlier police reforms.",
+    "date_details": "Exam year/date label: 1998. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Padmanabhaiah Committee",
+    "year": "2000",
+    "chairperson": "K. Padmanabhaiah",
+    "purpose": "Police reforms.",
+    "recommendation": "Recommended improvements in police recruitment, training and organisation.",
+    "memory_story": "2000: “2000 mein police ka naya millennium training” — recruitment, training and organisation reforms.",
+    "date_details": "Exam year/date label: 2000. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Malimath Committee",
+    "year": "2000–03",
+    "chairperson": "Justice V.S. Malimath",
+    "purpose": "Criminal justice system reforms.",
+    "recommendation": "Recommended changes to criminal procedure and the justice system.",
+    "memory_story": "2000–03: “2000 se 03 tak Malimath ne criminal justice ka case khola” — criminal justice system reforms.",
+    "date_details": "Exam year/date label: 2000–03. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Tarkunde Committee",
+    "year": "1974",
+    "chairperson": "V.M. Tarkunde",
+    "purpose": "Electoral reforms.",
+    "recommendation": "Recommended measures including electoral participation and reform.",
+    "memory_story": "1974: “74 mein Tarkunde ne election rules par tark kiya” — electoral reforms.",
+    "date_details": "Exam year/date label: 1974. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Dinesh Goswami Committee",
+    "year": "1990",
+    "chairperson": "Dinesh Goswami",
+    "purpose": "Electoral reforms.",
+    "recommendation": "Recommended changes concerning election expenditure, disqualification and election procedures.",
+    "memory_story": "1990: “90 mein Goswami ne election system ko go-slow nahi, reform bola” — election expenditure, disqualification and procedures.",
+    "date_details": "Exam year/date label: 1990. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Vohra Committee",
+    "year": "1993",
+    "chairperson": "N.N. Vohra",
+    "purpose": "Criminalisation of politics.",
+    "recommendation": "Examined the nexus among criminals, politicians and bureaucrats.",
+    "memory_story": "1993: “93 mein Vohra ne politics ke neeche ka network expose kiya” — criminal-politician-bureaucrat nexus.",
+    "date_details": "Set up in July 1993; report submitted in October 1993."
+   },
+   {
+    "name": "Indrajit Gupta Committee",
+    "year": "1998",
+    "chairperson": "Indrajit Gupta",
+    "purpose": "State funding of elections.",
+    "recommendation": "Recommended limited state funding of recognised political parties.",
+    "memory_story": "1998: “98 mein Gupta ne election funding ka public khata khola” — state funding of elections.",
+    "date_details": "Set up in 1998; report submitted in January 1999."
+   },
+   {
+    "name": "Shanta Kumar Committee",
+    "year": "2015",
+    "chairperson": "Shanta Kumar",
+    "purpose": "Restructuring the Food Corporation of India.",
+    "recommendation": "Recommended changes to FCI operations, procurement and food distribution.",
+    "memory_story": "2015: “15 mein Shanta ne FCI ka food stock check kiya” — FCI restructuring, procurement and distribution.",
+    "date_details": "Exam year/date label: 2015. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   }
+  ]
+ },
+ {
+  "category": "Institutions & Constitutional Articles",
+  "items": [
+   {
+    "name": "Election Commission of India",
+    "year": "Article 324",
+    "chairperson": "Constitutional body",
+    "purpose": "Superintendence, direction and control of elections.",
+    "recommendation": "Constitutional authority under Article 324.",
+    "memory_story": "Article 324: “3-2-4: election ka control ek constitutional address” — ECI superintendence, direction and control.",
+    "date_details": "Exam year/date label: Article 324. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Finance Commission",
+    "year": "Article 280",
+    "chairperson": "Constitutional body",
+    "purpose": "Recommend distribution of tax revenues between Union and states.",
+    "recommendation": "Normally constituted every five years.",
+    "memory_story": "Article 280: “2-8-0: tax ka paisa Centre-State mein baanto” — Finance Commission recommends tax devolution.",
+    "date_details": "Exam year/date label: Article 280. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable. 16th FC (Panagariya): report tabled 1 Feb 2026, award 2026–31, 41% devolution."
+   },
+   {
+    "name": "Comptroller and Auditor General",
+    "year": "Article 148",
+    "chairperson": "Constitutional authority",
+    "purpose": "Audit of Union and state government accounts.",
+    "recommendation": "Independent constitutional audit authority.",
+    "memory_story": "Article 148: “1-4-8: public money ka audit” — CAG audits Union and state accounts.",
+    "date_details": "Exam year/date label: Article 148. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "Union Public Service Commission",
+    "year": "Articles 315–323",
+    "chairperson": "Constitutional body",
+    "purpose": "Recruitment and related advisory functions for Union services.",
+    "recommendation": "Constitutional body.",
+    "memory_story": "Articles 315–323: “315 se 323 tak UPSC ka service corridor” — recruitment and advisory role.",
+    "date_details": "Exam year/date label: Articles 315–323. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "National Commission for Scheduled Castes",
+    "year": "Article 338",
+    "chairperson": "Constitutional commission",
+    "purpose": "Safeguards for Scheduled Castes.",
+    "recommendation": "Separate constitutional commission after the 89th Amendment.",
+    "memory_story": "Article 338: “338 — SC safeguards” — NCSC monitors safeguards for Scheduled Castes.",
+    "date_details": "Exam year/date label: Article 338. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "National Commission for Scheduled Tribes",
+    "year": "Article 338A",
+    "chairperson": "Constitutional commission",
+    "purpose": "Safeguards for Scheduled Tribes.",
+    "recommendation": "Separate constitutional commission from 2004.",
+    "memory_story": "Article 338A: “338 ke baad A — Adivasi commission alag” — NCST safeguards for Scheduled Tribes.",
+    "date_details": "Exam year/date label: Article 338A. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "National Commission for Backward Classes",
+    "year": "Article 338B",
+    "chairperson": "Constitutional commission",
+    "purpose": "Safeguards for socially and educationally backward classes.",
+    "recommendation": "Constitutional status through the 102nd Amendment, 2018.",
+    "memory_story": "Article 338B: “338 ke baad B — Backward Classes” — NCBC constitutional status via 102nd Amendment, 2018.",
+    "date_details": "Exam year/date label: Article 338B. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "GST Council",
+    "year": "Article 279A",
+    "chairperson": "Union Finance Minister chairs it",
+    "purpose": "Recommend GST-related matters.",
+    "recommendation": "Constitutional body created through the 101st Amendment.",
+    "memory_story": "Article 279A: “279 ke baad A — GST ka adda” — Council recommends GST matters; 101st Amendment.",
+    "date_details": "Exam year/date label: Article 279A. Where a separate report, Act or implementation year is known, it should be memorised separately; do not treat these dates as interchangeable."
+   },
+   {
+    "name": "NITI Aayog",
+    "year": "2015 (1 January)",
+    "chairperson": "Prime Minister of India",
+    "purpose": "Policy think tank and cooperative federalism.",
+    "recommendation": "Replaced the Planning Commission.",
+    "memory_story": "2015: “15 mein Planning Commission ko bye, NITI ka naya think tank” — established 1 January 2015; PM is chairperson.",
+    "date_details": "Established on 1 January 2015 by a Union Cabinet resolution; it replaced the Planning Commission."
+   }
+  ]
+ },
+ {
+  "category": "Madhya Pradesh & MPPSC Special",
+  "items": [
+   {
+    "name": "Formation of Madhya Pradesh",
+    "year": "1 Nov 1956",
+    "chairperson": "Fazl Ali SRC (1953); 1st CM Ravi Shankar Shukla",
+    "purpose": "States Reorganisation Act 1956 reorganised states on language lines.",
+    "recommendation": "Merged Madhya Bharat, Vindhya Pradesh, Bhopal state and Mahakoshal (Hindi-speaking Central Provinces); capital Bhopal; largest state by area until 2000.",
+    "memory_story": "1 Nov 1956: 4 nadiyan (4 units) ek 'Madhya' sagar mein mili — Bhopal ki baithak, Shukla ji pehle sarpanch-CM.",
+    "date_details": "SRC report Sept 1953 → Act Aug 1956 → effective 1 Nov 1956."
+   },
+   {
+    "name": "Chhattisgarh carved out",
+    "year": "1 Nov 2000",
+    "chairperson": "Vajpayee govt; MP Reorganisation Act 2000",
+    "purpose": "Demand for separate state of 16 south-eastern tribal-dominated districts.",
+    "recommendation": "Chhattisgarh became 26th state; MP lost forests/minerals and its 'largest state' tag to Rajasthan.",
+    "memory_story": "1 Nov 2000: wahi tareekh jab MP ne 'bada bhai' ka rutba chhoda — 44 saal baad dobara 1 Nov ko batwara.",
+    "date_details": "Same date as MP's 1956 formation — easy pair."
+   },
+   {
+    "name": "Bhopal Gas Tragedy",
+    "year": "2–3 Dec 1984",
+    "chairperson": "Union Carbide (UCIL) plant, Bhopal; Warren Anderson (CEO)",
+    "purpose": "Methyl isocyanate (MIC) leak from pesticide plant.",
+    "recommendation": "World's worst industrial disaster; Bhopal Gas Leak (Processing of Claims) Act 1985; led to Environment Protection Act 1986.",
+    "memory_story": "2-3 raat ki 'Dec' mein 'MIC' ne so rahe sheher ko sulaya; 1985 mein Act, 1986 mein EPA — teen saal ki seedhi.",
+    "date_details": "Night of 2–3 Dec 1984; settlement 1989 (US$470 m)."
+   },
+   {
+    "name": "MP Lokayukta Act",
+    "year": "1981",
+    "chairperson": "MP Govt",
+    "purpose": "Anti-corruption ombudsman at state level.",
+    "recommendation": "Lokayukta & Up-Lokayukta Adhiniyam 1981; investigates public servants' corruption.",
+    "memory_story": "81 mein 'Lok' ka 'Ayukt' — MP ne ek-aur-ek (1+8+1) ki tarah pehra bithaya.",
+    "date_details": "Maharashtra 1971 was first state; MP 1981."
+   },
+   {
+    "name": "MP Panchayat Raj Adhiniyam",
+    "year": "1993 (implemented 1994)",
+    "chairperson": "MP Govt after 73rd Amendment",
+    "purpose": "Constitutional status to Panchayats (73rd Amendment in force 24 Apr 1993).",
+    "recommendation": "MP Panchayat Raj Evam Gram Swaraj Adhiniyam 1993: three-tier Gram–Janpad–Zila Panchayat; PESA 1996 for Scheduled Areas.",
+    "memory_story": "93 ka Adhiniyam: Gaon (Gram) → Janpad → Zila — 3 seedhiyan, jaise Mehta ki 3-tier.",
+    "date_details": "Verify exact Act-year in MP Panchayat Act text before exam."
+   },
+   {
+    "name": "Rani Durgavati's last stand",
+    "year": "1564",
+    "chairperson": "Rani Durgavati (Gond, Garha-Mandla) vs Mughal general Asaf Khan",
+    "purpose": "Akbar's expansion into Garha-Katanga.",
+    "recommendation": "She fought at Narrai/Narharkot and chose death over capture (24 June 1564).",
+    "memory_story": "Durga (Durgavati) ne 1564 mein Akbar ki fauj ko Narai nala par roka — 'Durga' ban gayi Garha ki shaan.",
+    "date_details": "Born 5 Oct 1524, Kalinjar; State holds Balidan Diwas 24 June."
+   },
+   {
+    "name": "Rani Avantibai Lodhi",
+    "year": "1857–58",
+    "chairperson": "Rani of Ramgarh (Mandla)",
+    "purpose": "British took Ramgarh under Court of Wards after husband's death.",
+    "recommendation": "Led revolt in 1857; sacrificed herself 20 Mar 1858 near Dindori.",
+    "memory_story": "Avanti ne 57 mein Ramgarh se talwar uthayi, 58 mein khud ko hi shaheed kiya.",
+    "date_details": "Revolt 1857; death 20 Mar 1858."
+   },
+   {
+    "name": "Tatya Tope captured",
+    "year": "Apr 1859",
+    "chairperson": "Tatya Tope, betrayed by Man Singh of Narwar",
+    "purpose": "Last major rebel leader of 1857 revolt in Central India.",
+    "recommendation": "Captured at Paron forest (Shivpuri); hanged 18 Apr 1859.",
+    "memory_story": "Tatya 'Tope' ki 'Paron' mein dhokhe se pakad — Shivpuri ka aakhri 59 (59 ka jaal).",
+    "date_details": "Guerrilla war 1858–59."
+   },
+   {
+    "name": "Sanchi Stupa",
+    "year": "3rd c. BCE (UNESCO 1989)",
+    "chairperson": "Ashoka; Vidisha",
+    "purpose": "Buddhist relic shrine built on Ashoka's order; Devi (his queen) from Vidisha.",
+    "recommendation": "Great Stupa No.1 with four toranas; gifted by Satavahanas, Shungas added railings; UNESCO WHS 1989.",
+    "memory_story": "Ashoka ne Sanchi mein 'Santa' stupa banwaya; chaaron darwaze (toran) Satavahana ne sajaye.",
+    "date_details": "UNESCO 1989."
+   }
+  ]
+ },
+ {
+  "category": "Polity Milestones (Acts → Constitution)",
+  "items": [
+   {
+    "name": "Regulating Act",
+    "year": "1773",
+    "chairperson": "Lord North; Warren Hastings",
+    "purpose": "East India Company's misrule after Bengal revenue crisis.",
+    "recommendation": "First step to control Company: Governor of Bengal became Governor-General; Supreme Court at Calcutta (1774).",
+    "memory_story": "73 mein Regulation laga: Hastings 'General' bana, Calcutta mein Court.",
+    "date_details": "Pitt's India Act 1784: Board of Control → dual govt."
+   },
+   {
+    "name": "Charter Acts 1813 / 1833 / 1853",
+    "year": "1813, 1833, 1853",
+    "chairperson": "Parliament; Bentinck (1833)",
+    "purpose": "Renewal of Company's charter every 20 years.",
+    "recommendation": "1813: monopoly ended (except tea/China), ₹1 lakh for education. 1833: 'Governor-General of India', Law Member. 1853: open ICS competition, separate legislative council.",
+    "memory_story": "13: trade khula; 33: Bentinck 'Bharat' ka GG; 53: ICS ki pariksha.",
+    "date_details": "Order: 1813→1833→1853."
+   },
+   {
+    "name": "Government of India Act 1858",
+    "year": "1858",
+    "chairperson": "Viceroy Canning (first Viceroy)",
+    "purpose": "Revolt of 1857 ended Company rule.",
+    "recommendation": "Power passed to Crown; Secretary of State for India with a Council of India.",
+    "memory_story": "58: Company ka 'Cancel', Crown ki entry.",
+    "date_details": "Queen's Proclamation 1 Nov 1858."
+   },
+   {
+    "name": "Indian Councils Act 1909 (Morley–Minto)",
+    "year": "1909",
+    "chairperson": "Morley (Sec. of State), Minto (Viceroy)",
+    "purpose": "Pacify moderates after Partition of Bengal 1905.",
+    "recommendation": "Separate electorates for Muslims; Indian member in Viceroy's Executive Council (S.P. Sinha).",
+    "memory_story": "1909: Minto ne Muslim ko alag matdaan — 'Muslim' vote ki alag Minto-ti.",
+    "date_details": "Father of communal electorate: Minto."
+   },
+   {
+    "name": "Government of India Act 1919 (Montagu–Chelmsford)",
+    "year": "1919",
+    "chairperson": "Montagu; Chelmsford",
+    "purpose": "Post-WWI reforms; 1917 Montagu Declaration.",
+    "recommendation": "Dyarchy in provinces (transferred/reserved subjects); bicameral Centre.",
+    "memory_story": "19: do (dyarchy) ka khel — 'transferred' aur 'reserved' dono.",
+    "date_details": "Came into force 1921."
+   },
+   {
+    "name": "Government of India Act 1935",
+    "year": "1935",
+    "chairperson": "Britain; Simon & Round Table recs",
+    "purpose": "Federation plan and provincial autonomy.",
+    "recommendation": "Provincial autonomy; All-India Federation proposed; Federal Court (1937); RBI (1935). Source of ~⅔ of the Constitution.",
+    "memory_story": "35 ka 'Constitution ka maa' — 1935 mein Federal Court, RBI aur autonomy.",
+    "date_details": "1937 provincial elections."
+   },
+   {
+    "name": "Cabinet Mission",
+    "year": "1946",
+    "chairperson": "Pethick-Lawrence, Cripps, A.V. Alexander",
+    "purpose": "Transfer of power; Muslim League demand for Pakistan.",
+    "recommendation": "16 May 1946 plan: loose federation, 3 groups (A,B,C), Constituent Assembly with provincial election.",
+    "memory_story": "3 sadasya, 3 group, 16 May — teen-teen ka plan.",
+    "date_details": "Arrived 24 Mar 1946; Interim Govt 2 Sept 1946."
+   },
+   {
+    "name": "Constituent Assembly first meeting",
+    "year": "9 Dec 1946",
+    "chairperson": "Sachchidananda Sinha (interim chair); Rajendra Prasad (president 11 Dec)",
+    "purpose": "To draft India's Constitution.",
+    "recommendation": "Objectives Resolution moved by Nehru 13 Dec 1946; Drafting Committee (Ambedkar) 29 Aug 1947.",
+    "memory_story": "9 Dec: Sinha ne sabha kholi, 11 Dec Prasad ne gaddi li, 13 Dec Nehru ne 'Objective' rakha.",
+    "date_details": "Adopted 26 Nov 1949; effective 26 Jan 1950 (2y 11m 18d)."
+   },
+   {
+    "name": "Kesavananda Bharati case",
+    "year": "24 Apr 1973",
+    "chairperson": "Chief Justice S.M. Sikri; 13-judge bench (7:6)",
+    "purpose": "Government's power to amend fundamental rights.",
+    "recommendation": "Basic Structure Doctrine: Parliament cannot alter the Constitution's basic structure.",
+    "memory_story": "1973: 13 judges ne 'Kesav' ka mandir bachaya — 7 vs 6 se.",
+    "date_details": "Overruled Golaknath (1967)."
+   },
+   {
+    "name": "42nd Amendment",
+    "year": "1976",
+    "chairperson": "Indira Gandhi (Emergency)",
+    "purpose": "Strengthen executive; Swaran Singh Committee.",
+    "recommendation": "'Mini-Constitution': Socialist, Secular, Integrity added; Fundamental Duties; 44th (1978) undid much.",
+    "memory_story": "76: Emergency ka 'mini' sanvidhan — 3 shabd preamble mein.",
+    "date_details": "Preamble amended once only."
+   },
+   {
+    "name": "52nd Amendment (Anti-defection)",
+    "year": "1985",
+    "chairperson": "Rajiv Gandhi govt",
+    "purpose": "Stop 'Aya Ram Gaya Ram' defections.",
+    "recommendation": "Tenth Schedule; disqualification on defection; 91st (2003) 1/3 split rule removed.",
+    "memory_story": "85: Aya Ram ko tala laga.",
+    "date_details": "Tenth Schedule."
+   },
+   {
+    "name": "73rd & 74th Amendments",
+    "year": "1992 (in force Apr / Jun 1993)",
+    "chairperson": "Narasimha Rao govt",
+    "purpose": "Constitutional status to local bodies.",
+    "recommendation": "73rd: Part IX Panchayats (24 Apr 1993), Eleventh Schedule; 74th: Part IXA Municipalities (1 Jun 1993), Twelfth Schedule; one-third seats for women.",
+    "memory_story": "73 gaon ke 11 kaam, 74 sheher ke 12 — Panchayat 11, Nagarpalika 12.",
+    "date_details": "Panchayati Raj Day: 24 Apr."
+   },
+   {
+    "name": "RTI Act",
+    "year": "12 Oct 2005",
+    "chairperson": "UPA-I; Aruna Roy / MKSS",
+    "purpose": "Transparency and accountability.",
+    "recommendation": "Citizens can seek information from public authorities within 30 days.",
+    "memory_story": "2005: 12 tareekh ko 'Right To Info' khula.",
+    "date_details": "Amended 2019."
+   },
+   {
+    "name": "Puttaswamy (Right to Privacy)",
+    "year": "24 Aug 2017",
+    "chairperson": "9-judge SC bench",
+    "purpose": "Aadhaar challenge; privacy as FR.",
+    "recommendation": "Privacy declared a Fundamental Right under Art 21.",
+    "memory_story": "2017: 9 judges ne 'privacy' ko 21 ke andar daala.",
+    "date_details": "Overruled MP Sharma (1954)."
+   },
+   {
+    "name": "Article 370 abrogated",
+    "year": "5 Aug 2019",
+    "chairperson": "Amit Shah; President order",
+    "purpose": "Integrate J&K fully.",
+    "recommendation": "J&K Reorganisation Act 2019: J&K & Ladakh UTs from 31 Oct 2019; SC upheld on 11 Dec 2023.",
+    "memory_story": "5 August: 370 ka 'tala' khula; 31 Oct ko nayi UT ki chaabi.",
+    "date_details": "Dec 2023: Constitution Bench upheld."
+   }
+  ]
+ },
+ {
+  "category": "History: Freedom Struggle & Key Dates",
+  "items": [
+   {
+    "name": "Battle of Plassey",
+    "year": "23 Jun 1757",
+    "chairperson": "Robert Clive vs Siraj-ud-Daulah (Mir Jafar betrayed)",
+    "purpose": "Company's power in Bengal.",
+    "recommendation": "British political foothold in India.",
+    "memory_story": "1757: 'Plassey' ke 'Clive' ne Mir Jafar ke saath sauda kiya.",
+    "date_details": "Followed by Buxar 22 Oct 1764."
+   },
+   {
+    "name": "Battle of Buxar",
+    "year": "22 Oct 1764",
+    "chairperson": "Hector Munro vs Mir Qasim, Shuja-ud-Daulah, Shah Alam II",
+    "purpose": "Challenge to Company.",
+    "recommendation": "Treaty of Allahabad 1765: Diwani rights of Bengal, Bihar, Orissa.",
+    "memory_story": "64 mein 'Buxar' ki jeet, 65 mein Diwani ki chaabi.",
+    "date_details": "Diwani 1765."
+   },
+   {
+    "name": "Revolt of 1857",
+    "year": "10 May 1857",
+    "chairperson": "Mangal Pandey (29 Mar 1857, Barrackpore); Rani Lakshmibai, Nana Sahib, Kunwar Singh, Bahadur Shah II",
+    "purpose": "Greased cartridges, Doctrine of Lapse, annexation.",
+    "recommendation": "First large-scale revolt; ended Company rule (GoI Act 1858).",
+    "memory_story": "10 May: Meerut mein pehli goli, Dilli mein Bahadur Shah ka naam.",
+    "date_details": "Started at Meerut."
+   },
+   {
+    "name": "INC founded",
+    "year": "28 Dec 1885",
+    "chairperson": "A.O. Hume; W.C. Bonnerjee (1st president)",
+    "purpose": "Political platform for educated Indians.",
+    "recommendation": "Founded at Bombay (Gokuldas Tejpal Sanskrit College).",
+    "memory_story": "1885: Hume ne 'Bom'bay mein Congress ki neev rakhi.",
+    "date_details": "Moderates era 1885–1905."
+   },
+   {
+    "name": "Partition of Bengal",
+    "year": "16 Oct 1905",
+    "chairperson": "Lord Curzon",
+    "purpose": "Administrative reason; divide-and-rule.",
+    "recommendation": "Swadeshi/Boycott; annulled 1911.",
+    "memory_story": "1905: Curzon ne Bengal kata, 1911 mein jod diya.",
+    "date_details": "Annulled 12 Dec 1911 at Delhi Durbar."
+   },
+   {
+    "name": "Muslim League founded",
+    "year": "30 Dec 1906",
+    "chairperson": "Nawab Salimullah, Aga Khan, Dacca",
+    "purpose": "Political rights for Muslims.",
+    "recommendation": "Founded at Dhaka.",
+    "memory_story": "Dec 06: Dacca mein Salimullah ne 'League' chalayi.",
+    "date_details": ""
+   },
+   {
+    "name": "Jallianwala Bagh",
+    "year": "13 Apr 1919",
+    "chairperson": "Gen. Dyer, Amritsar; Michael O'Dwyer",
+    "purpose": "Protest against Rowlatt Act.",
+    "recommendation": "Mass killing; Tagore returned Knighthood; Hunter Committee.",
+    "memory_story": "13 April, Baisakhi ka din, Bagh mein 1650 round.",
+    "date_details": "Rowlatt Act Mar 1919."
+   },
+   {
+    "name": "Non-Cooperation Movement",
+    "year": "1 Aug 1920",
+    "chairperson": "Gandhi; Khilafat (Ali brothers)",
+    "purpose": "Rowlatt, Jallianwala and Khilafat wrongs.",
+    "recommendation": "Boycott schools, courts, foreign cloth; withdrawn after Chauri Chaura (4 Feb 1922).",
+    "memory_story": "1920 se 22 tak 'Non' mana — Chauri Chaura ne 'Naa' kaha.",
+    "date_details": "Nagpur session Dec 1920."
+   },
+   {
+    "name": "Dandi March",
+    "year": "12 Mar–6 Apr 1930",
+    "chairperson": "Gandhi, 78 volunteers",
+    "purpose": "Salt tax; Poorna Swaraj Dec 1929 Lahore (Nehru).",
+    "recommendation": "Civil Disobedience Movement: Sabarmati to Dandi (240 mi).",
+    "memory_story": "30 mein 'Dandi' ka namak — 78 saathi, 24 din.",
+    "date_details": "Lahore 31 Dec 1929."
+   },
+   {
+    "name": "Poona Pact",
+    "year": "24 Sep 1932",
+    "chairperson": "Gandhi & Ambedkar",
+    "purpose": "Communal Award separate electorates for Depressed Classes.",
+    "recommendation": "Reserved seats in joint electorates instead.",
+    "memory_story": "32: Poona mein Ambedkar-Gandhi ka 'pact'.",
+    "date_details": ""
+   },
+   {
+    "name": "Quit India Movement",
+    "year": "8 Aug 1942",
+    "chairperson": "Gandhi ('Do or Die'); Gowalia Tank, Bombay",
+    "purpose": "Cripps Mission failed (1942).",
+    "recommendation": "Mass movement; leaders arrested 9 Aug.",
+    "memory_story": "8-8-42: Aath August, 'Karo ya Maro'.",
+    "date_details": "Aruna Asaf Ali hoisted flag."
+   },
+   {
+    "name": "Independence and Partition",
+    "year": "15 Aug 1947",
+    "chairperson": "Mountbatten; Radcliffe Line",
+    "purpose": "Mountbatten Plan 3 June 1947; Indian Independence Act 18 Jul 1947.",
+    "recommendation": "India & Pakistan; Constitution 26 Jan 1950.",
+    "memory_story": "47: Mountbatten ka 3 June plan, 15 Aug ka tiranga.",
+    "date_details": "Republic 26 Jan 1950."
+   },
+   {
+    "name": "Battle of Panipat I / II / III",
+    "year": "1526 / 1556 / 1761",
+    "chairperson": "Babur vs Ibrahim Lodi; Akbar (Bairam Khan) vs Hemu; Abdali vs Marathas",
+    "purpose": "Control of Delhi.",
+    "recommendation": "I: Mughal rule began; II: restored Mughals; III: Marathas weakened.",
+    "memory_story": "15-26 Babur, 15-56 Akbar, 17-61 Abdali — teen Panipat, teen raja.",
+    "date_details": ""
+   },
+   {
+    "name": "Kalinga War & Ashoka",
+    "year": "261 BCE",
+    "chairperson": "Ashoka",
+    "purpose": "Expansion → remorse.",
+    "recommendation": "Adopted Buddhism, Dhamma; Rock Edict XIII records it.",
+    "memory_story": "261: Kalinga ki laash dekh kar Ashoka 'Dhamma' bana.",
+    "date_details": "Chandragupta Maurya 321 BCE."
+   }
+  ]
+ },
+ {
+  "category": "Economy: Key Dates & Reforms",
+  "items": [
+   {
+    "name": "RBI established",
+    "year": "1 Apr 1935",
+    "chairperson": "Hilton Young Commission; first governor Osborne Smith",
+    "purpose": "Central bank for India.",
+    "recommendation": "Nationalised 1 Jan 1949; HQ Mumbai (moved from Calcutta).",
+    "memory_story": "35: Hilton ne RBI banayi; 49 mein sarkar ki.",
+    "date_details": "Bank nationalisation: 14 banks 1969; 6 more 1980."
+   },
+   {
+    "name": "Planning Commission & First Five Year Plan",
+    "year": "1950 / 1951",
+    "chairperson": "Nehru; Harrod–Domar (1st FYP)",
+    "purpose": "Planned economic development.",
+    "recommendation": "Planning Commission est. 15 Mar 1950; 1st FYP 1951–56 (agriculture); 2nd FYP: Mahalanobis (industry). Replaced by NITI Aayog 1 Jan 2015.",
+    "memory_story": "50 Commission, 51 FYP — 1 se shuru, 2015 mein khatam.",
+    "date_details": "12th Plan ended 2017."
+   },
+   {
+    "name": "Green Revolution",
+    "year": "1966–67",
+    "chairperson": "M.S. Swaminathan, Borlaug, C. Subramaniam",
+    "purpose": "Food shortage, PL-480 dependence.",
+    "recommendation": "HYV seeds, fertilisers in Punjab, Haryana, W. UP; MP later in wheat/soybean.",
+    "memory_story": "66-67: HYV ki 'Hari' kranti.",
+    "date_details": ""
+   },
+   {
+    "name": "Bank Nationalisation",
+    "year": "19 Jul 1969",
+    "chairperson": "Indira Gandhi",
+    "purpose": "Credit to agriculture and small sector.",
+    "recommendation": "14 major banks nationalised; 6 more on 15 Apr 1980.",
+    "memory_story": "19-7-69: 14 bank sarkari — 6 aur 1980 mein.",
+    "date_details": ""
+   },
+   {
+    "name": "1991 Economic Reforms (LPG)",
+    "year": "24 Jul 1991",
+    "chairperson": "P.V. Narasimha Rao, Manmohan Singh",
+    "purpose": "BoP crisis; gold pledged.",
+    "recommendation": "Liberalisation, Privatisation, Globalisation; abolition of industrial licensing; Narasimham Committee I.",
+    "memory_story": "91: Singh ka budget, LPG ki shuruaat — gold girvi.",
+    "date_details": "New Industrial Policy 24 Jul 1991."
+   },
+   {
+    "name": "SEBI statutory status",
+    "year": "1992 (est. 1988)",
+    "chairperson": "Parliament",
+    "purpose": "Regulate stock markets.",
+    "recommendation": "SEBI Act 1992 gave statutory powers.",
+    "memory_story": "88 mein janam, 92 mein 'kanooni'.",
+    "date_details": ""
+   },
+   {
+    "name": "FRBM Act",
+    "year": "2003",
+    "chairperson": "Vajpayee govt; N.K. Singh Committee 2016 review",
+    "purpose": "Fiscal discipline.",
+    "recommendation": "Targeted fiscal deficit 3% GDP; revenue deficit zero; effective 2004.",
+    "memory_story": "03: FRBM ne 3% ki lakshman rekha kheenchi.",
+    "date_details": ""
+   },
+   {
+    "name": "MGNREGA",
+    "year": "2 Feb 2006 (Act 2005)",
+    "chairperson": "UPA-I",
+    "purpose": "Rural employment guarantee.",
+    "recommendation": "100 days wage employment; started in 200 districts.",
+    "memory_story": "2005 Act, 2006 start: 100 din ki kamai.",
+    "date_details": "Renamed MGNREGA 2009."
+   },
+   {
+    "name": "Jan Dhan Yojana",
+    "year": "28 Aug 2014",
+    "chairperson": "Narendra Modi",
+    "purpose": "Financial inclusion.",
+    "recommendation": "Zero-balance accounts; Aadhaar, Mobile (JAM trinity).",
+    "memory_story": "14: Jan Dhan ki shuruaat — Jam trinity.",
+    "date_details": ""
+   },
+   {
+    "name": "Demonetisation",
+    "year": "8 Nov 2016",
+    "chairperson": "PM Modi",
+    "purpose": "Black money and fake currency.",
+    "recommendation": "₹500/₹1000 withdrawn; ₹2000 introduced; SC upheld Jan 2023 (4:1).",
+    "memory_story": "8 Nov 2016: Raat 8 baje ₹1000 'out'.",
+    "date_details": ""
+   },
+   {
+    "name": "GST rollout",
+    "year": "1 Jul 2017",
+    "chairperson": "GST Council (Art 279A); Arun Jaitley",
+    "purpose": "One Nation One Tax.",
+    "recommendation": "101st Amendment 2016; four-slab structure; SGST/CGST/IGST.",
+    "memory_story": "1-7-17: 1 July se 1 desh ek kar.",
+    "date_details": ""
+   },
+   {
+    "name": "IBC, RERA & MPC",
+    "year": "2016",
+    "chairperson": "Parliament",
+    "purpose": "Insolvency resolution; real-estate regulation; inflation targeting.",
+    "recommendation": "IBC 2016; RERA 2016 (effective 1 May 2017); MPC 2016 (4% ±2).",
+    "memory_story": "16: 3 'R-I-M' — IBC, RERA, MPC.",
+    "date_details": ""
+   },
+   {
+    "name": "Interim Statutory bodies: NITI Aayog",
+    "year": "1 Jan 2015",
+    "chairperson": "PM chair; Arvind Panagariya first VC",
+    "purpose": "Replace Planning Commission.",
+    "recommendation": "Think-tank; cooperative federalism.",
+    "memory_story": "2015: NITI ne Planning ki jagah li.",
+    "date_details": "Details in Institutions category."
+   }
+  ]
+ },
+ {
+  "category": "Latest 2024–26 Updates (verify before exam)",
+  "items": [
+   {
+    "name": "Electoral Bonds struck down",
+    "year": "15 Feb 2024",
+    "chairperson": "SC Constitution Bench (CJI Chandrachud)",
+    "purpose": "Anonymous political funding.",
+    "recommendation": "Scheme declared unconstitutional (Art 19(1)(a) violation); SBI disclosed data.",
+    "memory_story": "24: Bond ka parda hata.",
+    "date_details": "Verdict ADR v UoI."
+   },
+   {
+    "name": "CAA Rules notified",
+    "year": "11 Mar 2024",
+    "chairperson": "MHA",
+    "purpose": "Rules for Citizenship Amendment Act 2019.",
+    "recommendation": "Fast-track citizenship for non-Muslim minorities from Afghanistan, Pakistan, Bangladesh (cut-off 31 Dec 2014).",
+    "memory_story": "Dec 2014 tak aaye, rules 11 March 24.",
+    "date_details": "Act passed Dec 2019."
+   },
+   {
+    "name": "18th Lok Sabha elections",
+    "year": "19 Apr–1 Jun 2024; result 4 Jun",
+    "chairperson": "ECI (CEC Rajiv Kumar); Modi sworn 9 Jun",
+    "purpose": "General elections.",
+    "recommendation": "NDA third term; BJP 240 seats; INDIA bloc 232 (verify).",
+    "memory_story": "4 June 24: 7 phase ka result, 9 June ko shapath.",
+    "date_details": "Om Birla re-elected Speaker."
+   },
+   {
+    "name": "New criminal laws",
+    "year": "1 Jul 2024",
+    "chairperson": "Parliament (Dec 2023 passage)",
+    "purpose": "Replace colonial laws.",
+    "recommendation": "BNS replaces IPC, BNSS replaces CrPC, BSA replaces Evidence Act.",
+    "memory_story": "1 July 24: IPC→BNS, CrPC→BNSS, Evidence→BSA — 'B' se Bharat.",
+    "date_details": ""
+   },
+   {
+    "name": "Union Budget 2024–25",
+    "year": "23 Jul 2024",
+    "chairperson": "Nirmala Sitharaman",
+    "purpose": "Employment, skilling, Viksit Bharat.",
+    "recommendation": "Angel tax abolished; Employment Linked Incentives.",
+    "memory_story": "7th budget: 23 July — rozgaar par zor.",
+    "date_details": ""
+   },
+   {
+    "name": "Ken–Betwa Link foundation",
+    "year": "25 Dec 2024",
+    "chairperson": "Modi at Khajuraho (MP)",
+    "purpose": "First national river-linking project (MP–UP).",
+    "recommendation": "Links Ken & Betwa; Panna Tiger Reserve impact.",
+    "memory_story": "Atal ke janmdin par MP ki Ken-Betwa ka 'milan'.",
+    "date_details": "MPPSC-hot."
+   },
+   {
+    "name": "One Nation One Election Bill",
+    "year": "17 Dec 2024",
+    "chairperson": "Law Min. Meghwal; JPC formed",
+    "purpose": "Simultaneous polls.",
+    "recommendation": "129th Constitution Amendment Bill introduced; sent to JPC.",
+    "memory_story": "24: 129 ki bill JPC ke hawale.",
+    "date_details": "Pending as of last check."
+   },
+   {
+    "name": "Waqf (Amendment) Act",
+    "year": "Apr 2025",
+    "chairperson": "Minority Affairs; JPC",
+    "purpose": "Waqf governance reforms.",
+    "recommendation": "Renamed UMEED; Waqf board composition and survey changes; litigated in SC.",
+    "memory_story": "25: Waqf mein UMEED ka naya adhyay.",
+    "date_details": "Verify status."
+   },
+   {
+    "name": "Caste enumeration decision",
+    "year": "30 Apr 2025",
+    "chairperson": "Cabinet Committee on Political Affairs",
+    "purpose": "Include caste in Census.",
+    "recommendation": "First caste count since 1931 (SECC 2011 separate).",
+    "memory_story": "30-4-25: CCPA ne jati-janganana ko hari jhandi.",
+    "date_details": "Reported 1881–1931 British counts."
+   },
+   {
+    "name": "Census 2027 (16th Census, 8th since Independence)",
+    "year": "1 Apr 2026 Phase I; Feb 2027 Phase II",
+    "chairperson": "Registrar General; ₹11,718.24 cr outlay",
+    "purpose": "Delayed since 2021 (COVID).",
+    "recommendation": "Phase I houselisting Apr–Sep 2026 (MP: self-enumeration 16–30 Apr, HLO 1–30 May); Phase II population enumeration + caste, reference date 1 Mar 2027 (1 Oct 2026 for snow-bound areas). First digital Census.",
+    "memory_story": "2026 ghar-ghar suchi, 2027 insaan-insaan ginti, 1 March 0:00 par.",
+    "date_details": "Women's reservation (106th Amend) follows Census/delimitation."
+   },
+   {
+    "name": "16th Finance Commission",
+    "year": "Report 17 Nov 2025; tabled 1 Feb 2026",
+    "chairperson": "Arvind Panagariya; set up 31 Dec 2023",
+    "purpose": "Award period 2026–31.",
+    "recommendation": "Vertical devolution kept at 41%; horizontal criteria include GDP contribution; MP's share fell ~0.5 pp (per one analysis).",
+    "memory_story": "16th = Pana-garia 41%.",
+    "date_details": "Effective 1 Apr 2026."
+   },
+   {
+    "name": "Union Budget 2026–27",
+    "year": "1 Feb 2026 (Sunday)",
+    "chairperson": "Nirmala Sitharaman",
+    "purpose": "First budget after 16th FC.",
+    "recommendation": "Tabled 16th FC report; ₹1.4 lakh cr FC grants to states.",
+    "memory_story": "1 Feb 26: Budget + FC report saath.",
+    "date_details": ""
+   },
+   {
+    "name": "Labour Codes in force",
+    "year": "21 Nov 2025",
+    "chairperson": "Union Govt",
+    "purpose": "Merge 29 labour laws.",
+    "recommendation": "Four codes: Wages, Industrial Relations, Social Security, OSH (verify).",
+    "memory_story": "4 code, 29 kanoon ghat kar.",
+    "date_details": ""
+   },
+   {
+    "name": "GST rate rationalisation",
+    "year": "22 Sep 2025",
+    "chairperson": "GST Council",
+    "purpose": "Simplify slabs.",
+    "recommendation": "Mostly 5% and 18%; 40% for sin goods (verify).",
+    "memory_story": "Do slab, ek 40.",
+    "date_details": "Council meeting 3 Sep 2025."
+   },
+   {
+    "name": "New Income-Tax Act 2025",
+    "year": "1 Apr 2026",
+    "chairperson": "Parliament",
+    "purpose": "Replace 1961 Act.",
+    "recommendation": "'Tax year' concept replaces PY/AY (verify).",
+    "memory_story": "1961 ka Act gaya, 2026 mein naya.",
+    "date_details": ""
+   }
+  ]
+ }
 ]

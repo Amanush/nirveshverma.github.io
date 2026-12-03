@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1e4f78">
 <meta name="description" content="MPPSC committee and commission revision app">
 <title>MPPSC Committees — Revision App</title>
 <style>
@@ -18,11 +18,17 @@ input{width:100%}button{cursor:pointer;font-weight:650}button.primary{background
 .meta{display:flex;justify-content:space-between;color:#68717d;font-size:12px;font-weight:700;letter-spacing:.04em}
 .progress{height:6px;background:#e9edf1;border-radius:9px;overflow:hidden;margin:12px 0 22px}.bar{height:100%;background:#26765f;width:0;transition:width .2s}
 h2{font-size:clamp(22px,4vw,30px);margin:0 0 10px}.year{font-size:25px;font-weight:800;color:#1e4f78;margin:6px 0 18px}
-.field{border-top:1px solid #edf0f3;padding-top:14px;margin-top:14px}.label{font-size:11px;color:#75808c;font-weight:800;letter-spacing:.08em;margin-bottom:6px}.value{line-height:1.55;font-size:16px}
+.field{border-top:1px solid #edf0f3;padding-top:14px;margin-top:14px}.memory{background:#fff8e9;border:1px solid #f0dfb8;border-radius:13px;padding:15px;margin-top:16px}.memory .label{color:#8a5b12}.memory .value{font-size:15px}.datebox{background:#f3f6fa;border-radius:12px;padding:13px;margin-top:14px}.label{font-size:11px;color:#75808c;font-weight:800;letter-spacing:.08em;margin-bottom:6px}.value{line-height:1.55;font-size:16px}
 .actions{display:flex;gap:10px;margin-top:16px}.actions button{flex:1}
 .list{display:none;margin-top:14px}.list-item{padding:14px;border:1px solid #e1e6eb;border-radius:12px;background:white;margin-bottom:8px;cursor:pointer}.list-item:hover{border-color:#829bb2}.list-item strong{display:block}.list-item small{display:block;color:#68717d;margin-top:4px}
 .footer{display:flex;justify-content:space-between;align-items:center;margin-top:18px;color:#68717d;font-size:12px}
 .note{font-size:12px;color:#68717d;line-height:1.5;margin-top:18px}
+input,select{font-size:16px;min-height:46px}button{min-height:46px;touch-action:manipulation}
+.card{touch-action:pan-y}.chips{display:flex;gap:8px;margin:0 0 12px}.chips button{flex:1;font-size:14px}
+button.on{background:#26765f;color:#fff;border-color:#26765f}
+.wrap{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.actions{position:fixed;left:0;right:0;bottom:0;margin:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fffffff2;border-top:1px solid #e0e5ea;z-index:5;max-width:900px;margin:auto}
+@media(prefers-color-scheme:dark){:root{color:#e8ebef;background:#12161b}.card,.list-item,select,input,button{background:#1c222a;color:#e8ebef;border-color:#2e3742}.actions{background:#12161bf2;border-color:#2e3742}.datebox{background:#202833}.memory{background:#2a2414;border-color:#5a4a1c}.year{color:#7db4e6}button.primary{background:#2c6aa0}.field{border-color:#2e3742}.pill{background:#223247;color:#a9c8e8}}
 @media(max-width:560px){.wrap{padding:16px 12px 32px}.toolbar{grid-template-columns:1fr}.actions{flex-wrap:wrap}.actions button{min-width:40%}}
 </style>
 </head>
@@ -31,8 +37,9 @@ h2{font-size:clamp(22px,4vw,30px);margin:0 0 10px}.year{font-size:25px;font-weig
 <header><div><h1>MPPSC Committees & Commissions</h1><div class="sub">Single-page revision app · Category-wise · Offline after data is loaded</div></div><div class="pill" id="totalBadge">Loading…</div></header>
 <div class="toolbar">
 <select id="category" aria-label="Choose category"></select>
-<input id="search" type="search" placeholder="Search name, year, chairperson…" aria-label="Search entries">
+<input id="search" type="search" placeholder="Search name, year, chairperson, mnemonic…" aria-label="Search entries">
 </div>
+<div class="chips"><button id="daily">⚡ Today's 10</button><button id="learned">☆ Mark learned</button></div>
 <div class="meta"><span id="categoryName">CATEGORY</span><span id="counter">—</span></div>
 <div class="progress"><div class="bar" id="bar"></div></div>
 <section class="card" id="card" aria-live="polite">
@@ -40,17 +47,19 @@ h2{font-size:clamp(22px,4vw,30px);margin:0 0 10px}.year{font-size:25px;font-weig
 <div class="field"><div class="label">CHAIRPERSON / KEY FIGURE</div><div class="value" id="chair"></div></div>
 <div class="field"><div class="label">WHY IT WAS FORMED / SUBJECT</div><div class="value" id="purpose"></div></div>
 <div class="field"><div class="label">RECOMMENDATION / OUTCOME</div><div class="value" id="recommendation"></div></div>
+<div class="datebox"><div class="label">DATE BREAKDOWN — SETUP / REPORT / ACT / IMPLEMENTATION</div><div class="value" id="dateDetails"></div></div>
+<div class="memory"><div class="label">HINGLISH MEMORY STORY</div><div class="value" id="memoryStory"></div></div>
 </section>
 <div class="actions" id="nav">
-<button id="prev">← Previous</button><button class="primary" id="next">Next →</button><button id="showList">Category list</button>
+<button id="prev">← Previous</button><button class="primary" id="next">Next →</button><button id="showList">List</button>
 </div>
 <div class="list" id="list"></div>
 <div class="footer"><span id="position">Entry 0</span><span id="totalCount"></span></div>
-<p class="note">Study note: verify constitution year, report year, Act year and operational year separately. This dataset is a revision aid; check primary sources before treating every entry as an exam fact.</p>
+<p class="note">Memory stories are custom Hinglish recall devices, not historical quotations. Date details distinguish constitution/appointment, report, Act and implementation years wherever available. Verify high-stakes facts against primary sources before the exam.</p>
 </div>
 <script>
 const DATA_URL = "./data.json";
-let database=[], categoryIndex=0, itemIndex=0, filtered=null;
+let label=null,learnedSet=new Set(JSON.parse((()=>{try{return localStorage.getItem("learned")||"[]"}catch(e){return"[]"}})())),database=[], categoryIndex=0, itemIndex=0, filtered=null;
 const $=id=>document.getElementById(id);
 async function init(){
  try{
@@ -60,10 +69,13 @@ async function init(){
   $("totalBadge").textContent=database.reduce((n,c)=>n+c.items.length,0)+" entries";
   $("totalCount").textContent=database.length+" categories";
   $("category").innerHTML=database.map((c,i)=>`<option value="${i}">${escapeHtml(c.category)} (${c.items.length})</option>`).join("");
-  $("category").addEventListener("change",()=>{categoryIndex=+$("category").value;itemIndex=0;filtered=null;render()});
+  $("category").addEventListener("change",()=>{label=null;categoryIndex=+$("category").value;itemIndex=0;filtered=null;render()});
   $("prev").addEventListener("click",()=>move(-1));
   $("next").addEventListener("click",()=>move(1));
   $("showList").addEventListener("click",showList);
+  $("daily").addEventListener("click",daily);$("learned").addEventListener("click",toggleLearned);
+  let sx=0;const c=$("card");c.addEventListener("touchstart",e=>sx=e.changedTouches[0].clientX,{passive:true});
+  c.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>60)move(d<0?1:-1)},{passive:true});
   $("search").addEventListener("input",search);
   render();
  }catch(e){$("name").textContent="Database could not be loaded";$("purpose").textContent=e.message+" — Keep index.html and data.json in the same GitHub repository folder."}
@@ -72,15 +84,21 @@ function currentItems(){return filtered||database[categoryIndex].items}
 function render(){
  const items=currentItems(); itemIndex=Math.max(0,Math.min(itemIndex,items.length-1));
  const x=items[itemIndex]; if(!x)return;
- $("categoryName").textContent=database[categoryIndex].category.toUpperCase();
+ $("categoryName").textContent=(label||database[categoryIndex].category).toUpperCase();$("learned").textContent=learnedSet.has(key(x))?"★ Learned":"☆ Mark learned";$("learned").classList.toggle("on",learnedSet.has(key(x)));window.scrollTo(0,0);
  $("counter").textContent=`${itemIndex+1} / ${items.length}`;
  $("bar").style.width=((itemIndex+1)/items.length*100)+"%";
  $("name").textContent=x.name;$("year").textContent=x.year;
- $("chair").textContent=x.chairperson;$("purpose").textContent=x.purpose;$("recommendation").textContent=x.recommendation;
+ $("chair").textContent=x.chairperson;$("purpose").textContent=x.purpose;$("recommendation").textContent=x.recommendation;$("dateDetails").textContent=x.date_details||"No separate date detail supplied.";$("memoryStory").textContent=x.memory_story||"No mnemonic supplied.";
  $("position").textContent=`Entry ${itemIndex+1} of ${items.length}`;
  $("prev").disabled=itemIndex===0;$("next").textContent=itemIndex===items.length-1?"Restart category →":"Next →";
  $("list").style.display="none";$("card").style.display="block";$("nav").style.display="flex";
 }
+function key(x){return x.name+"|"+x.year}
+function toggleLearned(){const x=currentItems()[itemIndex];const k=key(x);learnedSet.has(k)?learnedSet.delete(k):learnedSet.add(k);try{localStorage.setItem("learned",JSON.stringify([...learnedSet]))}catch(e){}render()}
+function daily(){const all=[];database.forEach((c,ci)=>c.items.forEach(x=>all.push({...x,categoryIndex:ci})));
+ const pool=all.filter(x=>!learnedSet.has(key(x)));const src=pool.length?pool:all;const d=new Date();let s=d.getFullYear()*372+d.getMonth()*31+d.getDate();
+ const pick=[];const a=[...src];while(pick.length<10&&a.length){s=(s*9301+49297)%233280;pick.push(a.splice(s%a.length,1)[0])}
+ filtered=pick;label="Today's 10";itemIndex=0;$("search").value="";render()}
 function move(step){const items=currentItems();if(step>0&&itemIndex===items.length-1)itemIndex=0;else itemIndex=Math.max(0,Math.min(items.length-1,itemIndex+step));render()}
 function showList(){
  const items=currentItems();$("card").style.display="none";$("nav").style.display="none";$("list").style.display="block";
@@ -89,14 +107,14 @@ function showList(){
 }
 function search(){
  const q=$("search").value.trim().toLowerCase();
- if(!q){filtered=null;itemIndex=0;render();return}
+ if(!q){filtered=null;label=null;itemIndex=0;render();return}
  const matches=[];
  database.forEach((c,ci)=>c.items.forEach(x=>{
-  if([c.category,x.name,x.year,x.chairperson,x.purpose,x.recommendation].join(" ").toLowerCase().includes(q))matches.push({...x,categoryIndex:ci});
+  if([c.category,x.name,x.year,x.chairperson,x.purpose,x.recommendation,x.memory_story,x.date_details].join(" ").toLowerCase().includes(q))matches.push({...x,categoryIndex:ci});
  }));
  if(!matches.length){$("name").textContent="No matching entries";$("year").textContent="";$("chair").textContent="";$("purpose").textContent="Try another keyword.";$("recommendation").textContent="";$("counter").textContent="0 results";$("bar").style.width="0";return}
- const first=matches[0];categoryIndex=first.categoryIndex;$("category").value=categoryIndex;filtered=matches;itemIndex=0;render();
- $("categoryName").textContent="SEARCH RESULTS";
+ const first=matches[0];categoryIndex=first.categoryIndex;$("category").value=categoryIndex;filtered=matches;label="SEARCH RESULTS";itemIndex=0;render();
+ 
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 init();
