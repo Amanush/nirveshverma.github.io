@@ -1,0 +1,544 @@
+[
+  {
+    "category": "Panchayati Raj",
+    "items": [
+      {
+        "name": "Balwant Rai Mehta Committee",
+        "year": "1957",
+        "chairperson": "Balwant Rai Mehta",
+        "purpose": "Review of the Community Development Programme and National Extension Service.",
+        "recommendation": "Recommended a three-tier Panchayati Raj system."
+      },
+      {
+        "name": "Santhanam Committee — Panchayat Finance",
+        "year": "1963",
+        "chairperson": "K. Santhanam",
+        "purpose": "Examined the financial resources of Panchayati Raj institutions.",
+        "recommendation": "Recommendations focused on strengthening Panchayat finances."
+      },
+      {
+        "name": "Ashok Mehta Committee",
+        "year": "1977",
+        "chairperson": "Ashok Mehta",
+        "purpose": "Review of Panchayati Raj.",
+        "recommendation": "Recommended a two-tier system: Mandal Panchayat and Zila Parishad."
+      },
+      {
+        "name": "G.V.K. Rao Committee",
+        "year": "1985",
+        "chairperson": "G.V.K. Rao",
+        "purpose": "Review of rural development and administration.",
+        "recommendation": "Recommended a central role for Zila Parishads in rural development."
+      },
+      {
+        "name": "L.M. Singhvi Committee",
+        "year": "1986",
+        "chairperson": "L.M. Singhvi",
+        "purpose": "Strengthening Panchayati Raj institutions.",
+        "recommendation": "Recommended constitutional recognition and empowerment of Gram Sabhas."
+      },
+      {
+        "name": "P.K. Thungon Committee",
+        "year": "1988",
+        "chairperson": "P.K. Thungon",
+        "purpose": "Examined constitutional status for local government.",
+        "recommendation": "Supported constitutional recognition of Panchayati Raj institutions."
+      },
+      {
+        "name": "Gadgil Committee — Panchayati Raj",
+        "year": "1988",
+        "chairperson": "V.N. Gadgil",
+        "purpose": "Proposals concerning Panchayati Raj and constitutional status.",
+        "recommendation": "Contributed to the debate preceding the 73rd Constitutional Amendment."
+      }
+    ]
+  },
+  {
+    "category": "Centre–State Relations",
+    "items": [
+      {
+        "name": "Dhar Commission",
+        "year": "1948",
+        "chairperson": "S.K. Dhar",
+        "purpose": "Examined the reorganisation of provinces.",
+        "recommendation": "Initially emphasised administrative convenience."
+      },
+      {
+        "name": "JVP Committee",
+        "year": "1948–49",
+        "chairperson": "Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya",
+        "purpose": "Examined linguistic reorganisation of states.",
+        "recommendation": "Opposed immediate reorganisation solely on linguistic grounds."
+      },
+      {
+        "name": "States Reorganisation Commission",
+        "year": "1953",
+        "chairperson": "Fazl Ali",
+        "purpose": "Examined the reorganisation of Indian states.",
+        "recommendation": "Recommended reorganisation; followed by the States Reorganisation Act, 1956."
+      },
+      {
+        "name": "Rajamannar Committee",
+        "year": "1969",
+        "chairperson": "P.V. Rajamannar",
+        "purpose": "Examined Centre–State relations.",
+        "recommendation": "Recommended greater autonomy for states."
+      },
+      {
+        "name": "Sarkaria Commission",
+        "year": "1983",
+        "chairperson": "Justice R.S. Sarkaria",
+        "purpose": "Reviewed Centre–State relations.",
+        "recommendation": "Recommended cooperative federalism and consultation with states."
+      },
+      {
+        "name": "Punchhi Commission",
+        "year": "2007",
+        "chairperson": "Justice M.M. Punchhi",
+        "purpose": "Reviewed Centre–State relations, including governors and emergency provisions.",
+        "recommendation": "Made recommendations on constitutional and intergovernmental relations."
+      }
+    ]
+  },
+  {
+    "category": "Administration & Governance",
+    "items": [
+      {
+        "name": "Gorwala Report",
+        "year": "1951",
+        "chairperson": "A.D. Gorwala",
+        "purpose": "Examined public administration and corruption.",
+        "recommendation": "Emphasised integrity and administrative efficiency."
+      },
+      {
+        "name": "Appleby Reports",
+        "year": "1953 and 1956",
+        "chairperson": "Paul H. Appleby",
+        "purpose": "Reviewed Indian public administration.",
+        "recommendation": "Recommended improvements in administrative organisation and management."
+      },
+      {
+        "name": "First Administrative Reforms Commission",
+        "year": "1966",
+        "chairperson": "Morarji Desai initially; later K. Hanumanthaiah",
+        "purpose": "Examined public administration reforms.",
+        "recommendation": "Produced reports on administration, personnel and institutional reform."
+      },
+      {
+        "name": "Santhanam Committee — Anti-corruption",
+        "year": "1962–64",
+        "chairperson": "K. Santhanam",
+        "purpose": "Examined prevention of corruption in public services.",
+        "recommendation": "Recommended stronger vigilance arrangements; contributed to the establishment of the CVC in 1964."
+      },
+      {
+        "name": "Hota Committee",
+        "year": "2004",
+        "chairperson": "P.C. Hota",
+        "purpose": "Reviewed civil service reforms.",
+        "recommendation": "Recommended improvements in civil service recruitment, performance and accountability."
+      },
+      {
+        "name": "Second Administrative Reforms Commission",
+        "year": "2005",
+        "chairperson": "Veerappa Moily",
+        "purpose": "Comprehensive review of public administration.",
+        "recommendation": "Produced 15 reports on governance and administrative reform."
+      }
+    ]
+  },
+  {
+    "category": "Social Justice & Commissions",
+    "items": [
+      {
+        "name": "First Backward Classes Commission",
+        "year": "1953",
+        "chairperson": "Kaka Kalelkar",
+        "purpose": "Identification of socially and educationally backward classes.",
+        "recommendation": "Submitted its report in 1955."
+      },
+      {
+        "name": "Mandal Commission",
+        "year": "1979",
+        "chairperson": "B.P. Mandal",
+        "purpose": "Identification of socially and educationally backward classes.",
+        "recommendation": "Submitted its report in 1980; recommended 27% reservation for OBCs in central services."
+      },
+      {
+        "name": "National Commission for Women",
+        "year": "Act: 1990; established: 1992",
+        "chairperson": "First chairperson: Jayanti Patnaik",
+        "purpose": "Review and protection of women's constitutional and legal safeguards.",
+        "recommendation": "Statutory body under the National Commission for Women Act, 1990."
+      },
+      {
+        "name": "National Commission for Minorities",
+        "year": "Act: 1992; operational: 1993",
+        "chairperson": "M.S. Qureshi (first chairperson)",
+        "purpose": "Safeguards for notified minority communities.",
+        "recommendation": "Statutory body under the National Commission for Minorities Act, 1992."
+      },
+      {
+        "name": "Sachar Committee",
+        "year": "2005",
+        "chairperson": "Justice Rajinder Sachar",
+        "purpose": "Socio-economic, educational and employment status of Muslims.",
+        "recommendation": "Submitted its report in 2006."
+      },
+      {
+        "name": "Ranganath Misra Commission",
+        "year": "2004",
+        "chairperson": "Justice Ranganath Misra",
+        "purpose": "Religious and linguistic minorities; socially and educationally backward sections.",
+        "recommendation": "Report submitted in 2007; examined reservation-related measures."
+      },
+      {
+        "name": "Rohini Commission",
+        "year": "2017",
+        "chairperson": "Justice G. Rohini",
+        "purpose": "Sub-categorisation of OBCs in the Central List.",
+        "recommendation": "Examined equitable distribution of reservation benefits."
+      },
+      {
+        "name": "Justice Verma Committee",
+        "year": "2012",
+        "chairperson": "Justice J.S. Verma",
+        "purpose": "Review of laws on sexual violence after the 2012 Delhi gang rape.",
+        "recommendation": "Submitted recommendations in 2013; informed the Criminal Law Amendment Act, 2013."
+      }
+    ]
+  },
+  {
+    "category": "Education",
+    "items": [
+      {
+        "name": "University Education Commission",
+        "year": "1948–49",
+        "chairperson": "Dr. S. Radhakrishnan",
+        "purpose": "Review of university education.",
+        "recommendation": "Recommendations on university standards and higher education."
+      },
+      {
+        "name": "Secondary Education Commission",
+        "year": "1952–53",
+        "chairperson": "A. Lakshmanaswami Mudaliar",
+        "purpose": "Review of secondary education.",
+        "recommendation": "Recommended diversification and improvement of secondary education."
+      },
+      {
+        "name": "Education Commission (Kothari)",
+        "year": "1964–66",
+        "chairperson": "D.S. Kothari",
+        "purpose": "Comprehensive review of education.",
+        "recommendation": "Recommended a common school system and the 10+2+3 structure."
+      },
+      {
+        "name": "Ramamurti Committee",
+        "year": "1990",
+        "chairperson": "Acharya Ramamurti",
+        "purpose": "Review of the National Policy on Education, 1986.",
+        "recommendation": "Recommended reforms emphasising equality and decentralisation."
+      },
+      {
+        "name": "Yash Pal Committee",
+        "year": "1993",
+        "chairperson": "Prof. Yash Pal",
+        "purpose": "Reduce the burden of school education.",
+        "recommendation": "Produced the report Learning Without Burden."
+      },
+      {
+        "name": "T.S.R. Subramanian Committee",
+        "year": "2015",
+        "chairperson": "T.S.R. Subramanian",
+        "purpose": "Review of the National Policy on Education.",
+        "recommendation": "Submitted recommendations for a new education policy."
+      },
+      {
+        "name": "Kasturirangan Committee",
+        "year": "2017",
+        "chairperson": "K. Kasturirangan",
+        "purpose": "Draft a new National Education Policy.",
+        "recommendation": "Submitted the draft NEP in 2019; NEP 2020 was adopted subsequently."
+      }
+    ]
+  },
+  {
+    "category": "Economy, Banking & Taxation",
+    "items": [
+      {
+        "name": "Chakravarty Committee",
+        "year": "1982",
+        "chairperson": "Sukhamoy Chakravarty",
+        "purpose": "Review of monetary system.",
+        "recommendation": "Examined monetary policy and monetary management."
+      },
+      {
+        "name": "Narasimham Committee I",
+        "year": "1991",
+        "chairperson": "M. Narasimham",
+        "purpose": "Financial and banking sector reforms.",
+        "recommendation": "Recommended banking-sector liberalisation and prudential reforms."
+      },
+      {
+        "name": "Chelliah Tax Reforms Committee",
+        "year": "1991",
+        "chairperson": "Raja J. Chelliah",
+        "purpose": "Direct and indirect tax reforms.",
+        "recommendation": "Recommended rationalisation of India's tax structure."
+      },
+      {
+        "name": "Tarapore Committee I",
+        "year": "1997",
+        "chairperson": "S.S. Tarapore",
+        "purpose": "Capital account convertibility.",
+        "recommendation": "Set out conditions and a roadmap for capital account convertibility."
+      },
+      {
+        "name": "Narasimham Committee II",
+        "year": "1998",
+        "chairperson": "M. Narasimham",
+        "purpose": "Further banking-sector reforms.",
+        "recommendation": "Recommended stronger banks, asset-quality improvements and consolidation."
+      },
+      {
+        "name": "Kelkar Task Force",
+        "year": "2002",
+        "chairperson": "Vijay Kelkar",
+        "purpose": "Direct and indirect tax reforms.",
+        "recommendation": "Recommended tax-base broadening and tax-system simplification."
+      },
+      {
+        "name": "Kelkar Committee — FRBM",
+        "year": "2004",
+        "chairperson": "Vijay Kelkar",
+        "purpose": "Fiscal consolidation and implementation of fiscal responsibility.",
+        "recommendation": "Made recommendations concerning fiscal discipline and the FRBM framework."
+      },
+      {
+        "name": "Tarapore Committee II",
+        "year": "2006",
+        "chairperson": "S.S. Tarapore",
+        "purpose": "Roadmap for fuller capital account convertibility.",
+        "recommendation": "Suggested a phased approach subject to macroeconomic conditions."
+      },
+      {
+        "name": "Raghuram Rajan Committee",
+        "year": "2008",
+        "chairperson": "Raghuram G. Rajan",
+        "purpose": "Financial-sector reforms.",
+        "recommendation": "Submitted A Hundred Small Steps."
+      },
+      {
+        "name": "Urjit Patel Committee",
+        "year": "2013",
+        "chairperson": "Urjit Patel",
+        "purpose": "Monetary policy framework.",
+        "recommendation": "Recommended inflation targeting and a monetary policy committee framework."
+      },
+      {
+        "name": "Nachiket Mor Committee",
+        "year": "2013",
+        "chairperson": "Nachiket Mor",
+        "purpose": "Financial inclusion.",
+        "recommendation": "Recommended universal access to banking and financial services."
+      },
+      {
+        "name": "N.K. Singh Committee",
+        "year": "2016",
+        "chairperson": "N.K. Singh",
+        "purpose": "Review of the FRBM framework.",
+        "recommendation": "Recommended a debt-based fiscal framework."
+      }
+    ]
+  },
+  {
+    "category": "Agriculture & Environment",
+    "items": [
+      {
+        "name": "Royal Commission on Agriculture",
+        "year": "1926",
+        "chairperson": "Lord Linlithgow",
+        "purpose": "Review of agriculture in British India.",
+        "recommendation": "Submitted recommendations on agricultural research, education and development."
+      },
+      {
+        "name": "National Commission on Agriculture",
+        "year": "1970",
+        "chairperson": "M.S. Swaminathan",
+        "purpose": "Comprehensive review of Indian agriculture.",
+        "recommendation": "Submitted its report in 1976; addressed agricultural development and productivity."
+      },
+      {
+        "name": "National Commission on Farmers",
+        "year": "2004",
+        "chairperson": "M.S. Swaminathan",
+        "purpose": "Farmers' distress and agricultural reforms.",
+        "recommendation": "Recommended measures including remunerative prices and farmer welfare."
+      },
+      {
+        "name": "Western Ghats Ecology Expert Panel",
+        "year": "2010",
+        "chairperson": "Madhav Gadgil",
+        "purpose": "Ecological assessment of the Western Ghats.",
+        "recommendation": "Submitted its report in 2011; recommended graded ecological protection."
+      },
+      {
+        "name": "High-Level Working Group on Western Ghats",
+        "year": "2012",
+        "chairperson": "K. Kasturirangan",
+        "purpose": "Review of the Gadgil panel recommendations.",
+        "recommendation": "Submitted its report in 2013; proposed distinguishing natural and cultural landscapes."
+      },
+      {
+        "name": "Ashok Dalwai Committee",
+        "year": "2016",
+        "chairperson": "Ashok Dalwai",
+        "purpose": "Doubling farmers' income.",
+        "recommendation": "Developed a roadmap for improving farmers' income by 2022."
+      }
+    ]
+  },
+  {
+    "category": "Police, Elections & Other Reforms",
+    "items": [
+      {
+        "name": "Gore Committee",
+        "year": "1971–73",
+        "chairperson": "D.P. Gore",
+        "purpose": "Police training.",
+        "recommendation": "Recommended improvements in police training."
+      },
+      {
+        "name": "National Police Commission",
+        "year": "1977",
+        "chairperson": "Dharam Vira",
+        "purpose": "Police organisation and reforms.",
+        "recommendation": "Submitted reports on police accountability, autonomy and organisation."
+      },
+      {
+        "name": "Ribeiro Committee",
+        "year": "1998",
+        "chairperson": "Julio Ribeiro",
+        "purpose": "Police reforms.",
+        "recommendation": "Recommended implementation of earlier police reform proposals."
+      },
+      {
+        "name": "Padmanabhaiah Committee",
+        "year": "2000",
+        "chairperson": "K. Padmanabhaiah",
+        "purpose": "Police reforms.",
+        "recommendation": "Recommended improvements in police recruitment, training and organisation."
+      },
+      {
+        "name": "Malimath Committee",
+        "year": "2000–03",
+        "chairperson": "Justice V.S. Malimath",
+        "purpose": "Criminal justice system reforms.",
+        "recommendation": "Recommended changes to criminal procedure and the justice system."
+      },
+      {
+        "name": "Tarkunde Committee",
+        "year": "1974",
+        "chairperson": "V.M. Tarkunde",
+        "purpose": "Electoral reforms.",
+        "recommendation": "Recommended measures including electoral participation and reform."
+      },
+      {
+        "name": "Dinesh Goswami Committee",
+        "year": "1990",
+        "chairperson": "Dinesh Goswami",
+        "purpose": "Electoral reforms.",
+        "recommendation": "Recommended changes concerning election expenditure, disqualification and election procedures."
+      },
+      {
+        "name": "Vohra Committee",
+        "year": "1993",
+        "chairperson": "N.N. Vohra",
+        "purpose": "Criminalisation of politics.",
+        "recommendation": "Examined the nexus among criminals, politicians and bureaucrats."
+      },
+      {
+        "name": "Indrajit Gupta Committee",
+        "year": "1998",
+        "chairperson": "Indrajit Gupta",
+        "purpose": "State funding of elections.",
+        "recommendation": "Recommended limited state funding of recognised political parties."
+      },
+      {
+        "name": "Shanta Kumar Committee",
+        "year": "2015",
+        "chairperson": "Shanta Kumar",
+        "purpose": "Restructuring the Food Corporation of India.",
+        "recommendation": "Recommended changes to FCI operations, procurement and food distribution."
+      }
+    ]
+  },
+  {
+    "category": "Institutions & Constitutional Articles",
+    "items": [
+      {
+        "name": "Election Commission of India",
+        "year": "Article 324",
+        "chairperson": "Constitutional body",
+        "purpose": "Superintendence, direction and control of elections.",
+        "recommendation": "Constitutional authority under Article 324."
+      },
+      {
+        "name": "Finance Commission",
+        "year": "Article 280",
+        "chairperson": "Constitutional body",
+        "purpose": "Recommend distribution of tax revenues between Union and states.",
+        "recommendation": "Normally constituted every five years."
+      },
+      {
+        "name": "Comptroller and Auditor General",
+        "year": "Article 148",
+        "chairperson": "Constitutional authority",
+        "purpose": "Audit of Union and state government accounts.",
+        "recommendation": "Independent constitutional audit authority."
+      },
+      {
+        "name": "Union Public Service Commission",
+        "year": "Articles 315–323",
+        "chairperson": "Constitutional body",
+        "purpose": "Recruitment and related advisory functions for Union services.",
+        "recommendation": "Constitutional body."
+      },
+      {
+        "name": "National Commission for Scheduled Castes",
+        "year": "Article 338",
+        "chairperson": "Constitutional commission",
+        "purpose": "Safeguards for Scheduled Castes.",
+        "recommendation": "Separate constitutional commission after the 89th Amendment."
+      },
+      {
+        "name": "National Commission for Scheduled Tribes",
+        "year": "Article 338A",
+        "chairperson": "Constitutional commission",
+        "purpose": "Safeguards for Scheduled Tribes.",
+        "recommendation": "Separate constitutional commission from 2004."
+      },
+      {
+        "name": "National Commission for Backward Classes",
+        "year": "Article 338B",
+        "chairperson": "Constitutional commission",
+        "purpose": "Safeguards for socially and educationally backward classes.",
+        "recommendation": "Constitutional status through the 102nd Amendment, 2018."
+      },
+      {
+        "name": "GST Council",
+        "year": "Article 279A",
+        "chairperson": "Union Finance Minister chairs it",
+        "purpose": "Recommend GST-related matters.",
+        "recommendation": "Constitutional body created through the 101st Amendment."
+      },
+      {
+        "name": "NITI Aayog",
+        "year": "2015 (1 January)",
+        "chairperson": "Prime Minister of India",
+        "purpose": "Policy think tank and cooperative federalism.",
+        "recommendation": "Replaced the Planning Commission."
+      }
+    ]
+  }
+]
