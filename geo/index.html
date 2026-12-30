@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Geography in 3 Lines</title>
+<meta name="claude:search" content="A geography revision app with numbered three-line facts on India, Madhya Pradesh and the world. Search, hide lines to test recall, mark facts as learnt and flip quiz cards. Built for competitive exam practice.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--card:#f7f9fa;--ink:#24333a;--mute:#5c6b72;--sea:#1f6673;--on:#fff;--line:#dde5e8;--land:#8a5a12;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Atkinson Hyperlegible',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:680px;margin:auto;padding:0 14px}
+h1{font:700 1.7rem/1.2 Literata,Georgia,serif;margin:18px 0 6px;color:var(--sea)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;z-index:9}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:6px}
+button,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px}
+nav button{font-size:.85rem;padding:0 2px}button{cursor:pointer}
+button[aria-pressed=true]{background:var(--sea);color:var(--on);border-color:var(--sea)}
+:focus-visible{outline:3px solid var(--land);outline-offset:2px}
+input,select{width:100%;padding:0 10px;margin-top:6px}
+.row{display:flex;gap:6px;margin-top:6px}.row button{flex:1}
+h2{font:700 1.15rem Literata,Georgia,serif;margin:22px 0 8px}
+article{background:var(--card);border-left:5px solid var(--sea);border-radius:4px 10px 10px 4px;padding:12px 14px;margin:10px 0;overflow-wrap:anywhere}
+article.done{border-left-color:var(--land)}
+article h3{margin:0 0 4px;font-size:1rem;color:var(--sea)}article p{margin:0}
+.hide p.x{filter:blur(6px);user-select:none}
+.foot{display:flex;justify-content:flex-end;margin-top:6px}.foot button{font-size:.85rem;padding:0 12px}
+.qa{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px}
+.qa b{display:block;color:var(--land)}
+.mute{color:var(--mute);font-size:.9rem;margin:4px 0}
+</style></head><body>
+<div class="w"><h1>Geography in 3 lines</h1><p class="mute" id="prog"></p></div>
+<header><div class="w"><nav id="nav"></nav><input id="s" type="search" placeholder="Search all facts" aria-label="Search all facts">
+<div id="ctl"><select id="sec" aria-label="Topic"></select><div class="row"><button id="rec" aria-pressed="false">Recall mode</button><button id="left" aria-pressed="false">Only not learnt</button></div></div></div></header>
+<main class="w" id="m"></main>
+<script>
+const $=i=>document.getElementById(i);
+let D,all;
+const tabs={india:'India',mp:'MP',world:'World',revise:'Revise',quiz:'Quiz'};
+let tab='india',idx=0,recall=false,left=false,done=new Set();
+try{done=new Set(JSON.parse(localStorage.getItem('geo-done')||'[]'))}catch(e){}
+function el(t,txt,c){const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e}
+function prog(){$('prog').textContent=done.size+' of '+all+' facts learnt'}
+function card(f){const a=el('article',null,done.has(f.id)?'done':'');a.append(el('h3',f.id+'. '+f.title));
+f.lines.forEach((l,i)=>a.append(el('p',l,i?'x':'')));
+if(recall){a.classList.add('hide');a.onclick=()=>a.classList.toggle('hide')}
+const b=el('button',done.has(f.id)?'Learnt ✓':'Mark learnt');b.setAttribute('aria-pressed',done.has(f.id));
+b.onclick=e=>{e.stopPropagation();done.has(f.id)?done.delete(f.id):done.add(f.id);try{localStorage.setItem('geo-done',JSON.stringify([...done]))}catch(x){}
+const on=done.has(f.id);b.textContent=on?'Learnt ✓':'Mark learnt';b.setAttribute('aria-pressed',on);a.classList.toggle('done',on);prog()};
+const d=el('div',null,'foot');d.append(b);a.append(d);return a}
+function draw(){if(!D)return;const m=$('m'),q=$('s').value.trim().toLowerCase();m.textContent='';
+[...$('nav').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===tab&&!q));
+$('ctl').hidden=tab==='quiz'&&!q;
+if(q){let n=0;D.sections.forEach(s=>{const h=s.facts.filter(f=>(s.title+' '+f.title+' '+f.lines.join(' ')).toLowerCase().includes(q)&&!(left&&done.has(f.id)));if(h.length){m.append(el('h2',s.title));h.forEach(f=>m.append(card(f)));n+=h.length}});
+if(!n)m.append(el('p','No fact matches. Try a shorter word, such as a river or state name.'));return}
+if(tab==='quiz'){m.append(el('p','Say your answer, then tap the question to check it.','mute'));
+D.quiz.forEach((x,i)=>{const b=el('button',(i+1)+'. '+x.q,'qa');b.onclick=()=>{const o=b.querySelector('b');o?o.remove():b.append(el('b',x.a))};m.append(b)});return}
+const list=D.sections.filter(s=>s.group===tab),s=list[idx];m.append(el('h2',s.title));
+const f=s.facts.filter(f=>!(left&&done.has(f.id)));f.forEach(x=>m.append(card(x)));
+if(!f.length)m.append(el('p','All learnt here. Pick the next topic.'));
+if(idx<list.length-1){const b=el('button','Next topic: '+list[idx+1].title,'qa');b.onclick=()=>{idx++;$('sec').value=idx;draw();scrollTo(0,0)};m.append(b)}}
+function topics(){$('sec').textContent='';D.sections.filter(s=>s.group===tab).forEach((s,i)=>{const o=el('option',s.title);o.value=i;$('sec').append(o)})}
+$('sec').onchange=e=>{idx=+e.target.value;draw();scrollTo(0,0)};$('s').oninput=draw;
+for(const [id,fn] of [['rec',()=>recall=!recall],['left',()=>left=!left]])$(id).onclick=e=>{e.target.setAttribute('aria-pressed',fn());draw()};
+function start(d){D=d;all=D.sections.reduce((n,s)=>n+s.facts.length,0);$('nav').textContent='';
+for(const k in tabs){const b=el('button',tabs[k]);b.dataset.k=k;b.onclick=()=>{tab=k;idx=0;$('s').value='';topics();draw();scrollTo(0,0)};$('nav').append(b)}
+tab='india';idx=0;topics();prog();draw()}
+function pick(){const m=$('m');m.textContent='';m.append(el('p','Choose geography.json to load the facts.'));
+const i=el('input');i.type='file';i.accept='.json';i.onchange=()=>i.files[0].text().then(x=>start(JSON.parse(x))).catch(()=>{m.append(el('p','That file is not valid JSON. Check for a missing comma or quote.'))});m.append(i)}
+fetch('geography.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(start).catch(pick);
+</script></body></html>
